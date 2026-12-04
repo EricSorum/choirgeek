@@ -17,6 +17,30 @@ import { Users } from './collections/Users'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 
+const rawDatabaseUrl =
+  process.env.DATABASE_URL ||
+  process.env.POSTGRES_URL_NON_POOLING ||
+  process.env.POSTGRES_URL ||
+  ''
+
+const isLocalDb =
+  rawDatabaseUrl.includes('127.0.0.1') || rawDatabaseUrl.includes('localhost')
+
+function normalizeConnectionString(urlString: string): string {
+  if (!urlString || isLocalDb) return urlString
+  try {
+    const parsed = new URL(urlString)
+    // Remove sslmode/supa params so pg uses our explicit pool.ssl config without verify-full self-signed errors
+    parsed.searchParams.delete('sslmode')
+    parsed.searchParams.delete('supa')
+    return parsed.toString()
+  } catch {
+    return urlString
+  }
+}
+
+const connectionString = normalizeConnectionString(rawDatabaseUrl)
+
 export default buildConfig({
   admin: {
     user: Users.slug,
@@ -44,7 +68,9 @@ export default buildConfig({
   },
   db: postgresAdapter({
     pool: {
-      connectionString: process.env.DATABASE_URL || '',
+      connectionString,
+      ssl: connectionString && !isLocalDb ? { rejectUnauthorized: false } : undefined,
+      max: process.env.VERCEL ? 5 : 10,
     },
   }),
   sharp,
