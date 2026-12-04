@@ -24,7 +24,7 @@ export function ShelfSelector({
   initialNotes,
   isLoggedIn,
 }: {
-  compositionId: number
+  compositionId: number | string
   workSlug: string
   initialShelves: ShelfValue[]
   initialNotes: string

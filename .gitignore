@@ -28,8 +28,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# payload generated
-/src/payload-types.ts
-
 # generated open-data import CSVs
 /data/import/

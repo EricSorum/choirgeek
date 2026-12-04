@@ -19,7 +19,7 @@ export function ReviewForm({
   defaultPerspective,
   isLoggedIn,
 }: {
-  compositionId: number
+  compositionId: number | string
   workSlug: string
   arrangements: Arrangement[]
   existingReview: Review | null
