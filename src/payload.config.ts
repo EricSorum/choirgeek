@@ -23,6 +23,10 @@ const rawDatabaseUrl =
   process.env.POSTGRES_URL ||
   ''
 
+if (!rawDatabaseUrl) {
+  throw new Error('No database URL found. Please set DATABASE_URL, POSTGRES_URL_NON_POOLING, or POSTGRES_URL environment variable.')
+}
+
 const isLocalDb =
   rawDatabaseUrl.includes('127.0.0.1') || rawDatabaseUrl.includes('localhost')
 
@@ -62,7 +66,7 @@ export default buildConfig({
     CollectionItems,
   ],
   editor: lexicalEditor(),
-  secret: process.env.PAYLOAD_SECRET || 'dev-secret-change-me',
+  secret: process.env.PAYLOAD_SECRET!,
   typescript: {
     outputFile: path.resolve(dirname, 'payload-types.ts'),
   },
