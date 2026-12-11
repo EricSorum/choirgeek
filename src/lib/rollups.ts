@@ -43,6 +43,10 @@ export async function recomputeCompositionArrangementRollups(
     }
   }
 
+  const rollupReq = req
+    ? ({ ...req, context: { ...(req.context ?? {}), skipRollup: true } } as PayloadRequest)
+    : undefined
+
   await payload.update({
     collection: 'compositions',
     id: compositionId,
@@ -53,7 +57,7 @@ export async function recomputeCompositionArrangementRollups(
       difficultyMax,
     },
     context: { skipRollup: true },
-    req,
+    req: rollupReq,
   })
 }
 
@@ -90,6 +94,10 @@ export async function recomputeCompositionRatingRollups(
 
   const ratingAverage = ratingCount > 0 ? Math.round((sum / ratingCount) * 100) / 100 : 0
 
+  const rollupReq = req
+    ? ({ ...req, context: { ...(req.context ?? {}), skipRollup: true } } as PayloadRequest)
+    : undefined
+
   await payload.update({
     collection: 'compositions',
     id: compositionId,
@@ -99,6 +107,6 @@ export async function recomputeCompositionRatingRollups(
       reviewCount,
     },
     context: { skipRollup: true },
-    req,
+    req: rollupReq,
   })
 }

@@ -14,6 +14,7 @@
     "generate:importmap": "payload generate:importmap",
     "seed:fixture": "tsx src/scripts/import-catalog.ts --dir data/fixtures",
     "seed:import": "tsx src/scripts/import-catalog.ts --dir data/import",
+    "seed:repertoire": "tsx src/scripts/import-repertoire-seed.ts",
     "ingest:open-data": "tsx src/scripts/ingest-open-data.ts"
   },
   "dependencies": {

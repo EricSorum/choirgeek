@@ -1,0 +1,748 @@
+external_id,slug,title,alternate_titles,languages,genres,period,composition_year,composition_year_display,duration_seconds,text_incipit,text_source,summary,source_name,source_url,confidence_status
+wd-c-Q115246095,bajulans-manoel-dias-de-oliveira,Bajulans,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246095,sourced
+wd-c-Q115246106,missa-de-oitavo-tom-manoel-dias-de-oliveira,Missa de oitavo tom,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246106,sourced
+wd-c-Q115246358,coro-para-o-entremes-jose-mauricio-nunes-garcia,Coro para o entremês,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246358,sourced
+wd-c-Q115246362,laudate-dominum-omnes-gentes-jose-mauricio-nunes-garcia,Laudate dominum omnes gentes,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246362,sourced
+wd-c-Q115246378,missa-pastoril-para-a-noite-de-natal-choir-orchestra-jose-mauricio-nunes-garcia,"Missa pastoril para a noite de natal - choir, orchestra",,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246378,sourced
+wd-c-Q115246346,antifona-para-benedictus-jose-mauricio-nunes-garcia,Antífona para Benedictus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246346,sourced
+wd-c-Q115246383,o-triunfo-da-america-jose-mauricio-nunes-garcia,O triunfo da América,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246383,sourced
+wd-c-Q115246367,matinas-da-assumpcao-de-n-sra-jose-mauricio-nunes-garcia,Matinas da assumpção de N. Srª.,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246367,sourced
+wd-c-Q106041130,abendstandchen-karl-marx,Abendständchen,,German,cantata,modern_20c,1935,1935,,,,,wikidata,http://www.wikidata.org/entity/Q106041130,sourced
+wd-c-Q115246386,regina-coeli-laetare-alleluia-jose-mauricio-nunes-garcia,Regina coeli laetare alleluia,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246386,sourced
+wd-c-Q115246098,eu-vos-adoro-manoel-dias-de-oliveira,Eu vos adoro,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246098,sourced
+wd-c-Q115246354,cantico-benedictus-jose-mauricio-nunes-garcia,Cântico benedictus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246354,sourced
+wd-c-Q115246374,missa-de-santa-cecilia-jose-mauricio-nunes-garcia,Missa de Santa Cecília,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246374,sourced
+wd-c-Q115246388,te-christe-solum-novimus-jose-mauricio-nunes-garcia,Te Christe solum novimus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246388,sourced
+wd-c-Q115246102,miserere-manoel-dias-de-oliveira,Miserere,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246102,sourced
+wd-c-Q115246379,missa-pastoril-para-a-noite-de-natal-jose-mauricio-nunes-garcia,Missa pastoril para a noite de natal,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246379,sourced
+wd-c-Q115246363,laudate-pueri-jose-mauricio-nunes-garcia,Laudate pueri,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246363,sourced
+wd-c-Q115246364,laudate-pueri-dominum-jose-mauricio-nunes-garcia,Laudate pueri dominum,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246364,sourced
+wd-c-Q115246349,ave-regina-caelorum-jose-mauricio-nunes-garcia,Ave Regina caelorum,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246349,sourced
+wd-c-Q115246369,matinas-da-conceicao-jose-mauricio-nunes-garcia,Matinas da Conceição,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246369,sourced
+wd-c-Q115246360,in-honorem-beatissimae-mariae-virginis-jose-mauricio-nunes-garcia,In Honorem Beatissimae Mariae Virginis,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246360,sourced
+wd-c-Q115246103,missa-abreviada-manoel-dias-de-oliveira,Missa abreviada,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246103,sourced
+wd-c-Q115246375,missa-de-sao-pedro-de-alcantara-jose-mauricio-nunes-garcia,Missa de São Pedro de Alcântara,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246375,sourced
+wd-c-Q115246351,bendito-e-louvado-seja-jose-mauricio-nunes-garcia,Bendito e louvado seja,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246351,sourced
+wd-c-Q115246356,cantico-de-zacarias-jose-mauricio-nunes-garcia,Cântico de Zacarias,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246356,sourced
+wd-c-Q115246352,bendito-e-louvado-seja-choir-orchestra-jose-mauricio-nunes-garcia,"Bendito e louvado seja - choir, orchestra",,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246352,sourced
+wd-c-Q57852869,la-varsovienne-jean-antoine-meissonnier,La Varsovienne,,French,cantata,romantic,1830,1830,,,,,wikidata,http://www.wikidata.org/entity/Q57852869,sourced
+wd-c-Q46067290,la-revolucion-josep-anselm-clave,La Revolución,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q46067290,sourced
+wd-c-Q109243784,la-cetra-appesa-azio-corghi,La cetra appesa,,,cantata,modern_20c,1994,1994,,,,,wikidata,http://www.wikidata.org/entity/Q109243784,sourced
+wd-c-Q115246111,popule-meus-manoel-dias-de-oliveira,Popule meus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246111,sourced
+wd-c-Q115246347,ave-maris-stella-jose-mauricio-nunes-garcia,Ave Maris Stella,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246347,sourced
+wd-c-Q115246100,eu-vos-adoro-do-maior-manoel-dias-de-oliveira,Eu vos adoro (Dó Maior),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246100,sourced
+wd-c-Q115246108,motetos-para-a-procissao-dos-passos-manoel-dias-de-oliveira,Motetos para a procissão dos Passos,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246108,sourced
+wd-c-Q115246365,magnificat-das-vesperas-de-sao-jose-jose-mauricio-nunes-garcia,Magnificat das vésperas de São José,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246365,sourced
+wd-c-Q115246387,sub-tuum-praesidium-jose-mauricio-nunes-garcia,Sub tuum praesidium,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246387,sourced
+wd-c-Q115246082,veni-sponsa-christi-emerico-lobo-de-mesquita,Veni sponsa Christi,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246082,sourced
+wd-c-Q115246373,missa-de-requiem-jose-mauricio-nunes-garcia,Missa de requiem,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246373,sourced
+wd-c-Q115246371,miserere-jose-mauricio-nunes-garcia,Miserere,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246371,sourced
+wd-c-Q115246370,matinas-de-nossa-senhora-do-carmo-jose-mauricio-nunes-garcia,Matinas de Nossa Senhora do Carmo,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246370,sourced
+wd-c-Q115246381,moteto-para-os-apostolos-jose-mauricio-nunes-garcia,Moteto para os apóstolos,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246381,sourced
+wd-c-Q115246359,flos-carmeli-jose-mauricio-nunes-garcia,Flos Carmeli,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246359,sourced
+wd-c-Q115246382,o-sacrum-convivium-jose-mauricio-nunes-garcia,O Sacrum Convivium,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246382,sourced
+wd-c-Q108875251,weihnachten-max-gulbins,Weihnachten,,German,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108875251,sourced
+wd-c-Q35103312,lutherkantate-rudolf-lutz,Lutherkantate,,German,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q35103312,sourced
+wd-c-Q707737,euryanthe-carl-maria-von-weber,Euryanthe,,German,grand opera,romantic,1823,1823,,,,,wikidata,http://www.wikidata.org/entity/Q707737,sourced
+wd-c-Q3539464,trionfi-carl-orff,Trionfi,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3539464,sourced
+wd-c-Q16932049,parnasso-in-festa-george-frideric-handel,Parnasso in Festa,,Italian,Baroque music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q16932049,sourced
+wd-c-Q3495369,stabat-mater-karol-szymanowski,Stabat Mater,,Polish,,modern_20c,1925,1925,,,,,wikidata,http://www.wikidata.org/entity/Q3495369,sourced
+wd-c-Q3521942,the-music-makers-edward-elgar,The Music Makers,,,,romantic,1912,1912,,,,,wikidata,http://www.wikidata.org/entity/Q3521942,sourced
+wd-c-Q56692275,nisi-dominus-rv-608-antonio-vivaldi,Nisi Dominus (RV 608),,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q56692275,sourced
+wd-c-Q14427043,symphony-no-4-ross-edwards,Symphony No. 4,,,,contemporary_21c,2001,2001,,,,,wikidata,http://www.wikidata.org/entity/Q14427043,sourced
+wd-c-Q57852869,la-varsovienne-daniel-francois-esprit-auber,La Varsovienne,,French,cantata,romantic,1830,1830,,,,,wikidata,http://www.wikidata.org/entity/Q57852869,sourced
+wd-c-Q16698479,slavsya-michael-glinka,Slavsya,,Russian,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q16698479,sourced
+wd-c-Q156435,der-freischutz-carl-maria-von-weber,Der Freischütz,,German,Romantic music,classical,1817,1817,,,,,wikidata,http://www.wikidata.org/entity/Q156435,sourced
+wd-c-Q2057527,angelus-wojciech-kilar,Angelus,,Polish,classical music,modern_20c,1984,1984,,,,,wikidata,http://www.wikidata.org/entity/Q2057527,sourced
+wd-c-Q6878134,kyrie-gloria-mass-bwv-232-i-early-version-johann-sebastian-bach,Kyrie-Gloria Mass BWV 232 I (early version),,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q6878134,sourced
+wd-c-Q1423582,messa-per-rossini-pietro-platania,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q607140,nun-ist-das-heil-und-die-kraft-bwv-50-johann-sebastian-bach,"Nun ist das Heil und die Kraft, BWV 50",,German,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q607140,sourced
+wd-c-Q15560388,music-of-the-spheres-rued-langgaard,Music of the Spheres,,,,modern_20c,1918,1918,,,,,wikidata,http://www.wikidata.org/entity/Q15560388,sourced
+wd-c-Q5104943,a-choral-fantasia-gustav-holst,A Choral Fantasia,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5104943,sourced
+wd-c-Q4822163,aure-soavi-e-lieti-george-frideric-handel,Aure soavi e lieti,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4822163,sourced
+wd-c-Q21086251,te-deum-carl-heinrich-graun,Te Deum,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q21086251,sourced
+wd-c-Q116246752,ave-stella-matutina-maistre-jhan,Ave stella matutina,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116246752,sourced
+wd-c-Q25449088,if-ye-love-me-thomas-tallis,If Ye Love Me,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q25449088,sourced
+wd-c-Q20876218,les-fulles-seques-enric-morera-i-viura,Les fulles seques,,Catalan,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q20876218,sourced
+wd-c-Q1423582,messa-per-rossini-gaetano-gaspari,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q300546,a-sea-symphony-ralph-vaughan-williams,A Sea Symphony,,English,,romantic,1909,1909,,,,,wikidata,http://www.wikidata.org/entity/Q300546,sourced
+wd-c-Q589115,nuper-rosarum-flores-guillaume-dufay,Nuper rosarum flores,,medieval Latin,motet,renaissance,1436,1436,,,,,wikidata,http://www.wikidata.org/entity/Q589115,sourced
+wd-c-Q1733265,prometheus-the-poem-of-fire-alexander-scriabin,Prometheus: The Poem of Fire,,,,romantic,1908,1908,,,,,wikidata,http://www.wikidata.org/entity/Q1733265,sourced
+wd-c-Q175557,symphony-no-13-dmitri-shostakovich,Symphony No. 13,,,,modern_20c,1962,1962,,,,,wikidata,http://www.wikidata.org/entity/Q175557,sourced
+wd-c-Q24938126,la-damoiselle-elue-claude-debussy,La Damoiselle élue,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q24938126,sourced
+wd-c-Q20724596,faust-et-helene-lili-boulanger,Faust et Hélène,,French,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q20724596,sourced
+wd-c-Q18235072,crucifixus-antonio-lotti,Crucifixus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q18235072,sourced
+wd-c-Q21085940,magnificat-in-d-major-jan-dismas-zelenka,Magnificat in D major,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q21085940,sourced
+wd-c-Q5655317,abramo-il-tuo-sembiante-alessandro-scarlatti,"Abramo, il tuo sembiante",,Italian,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5655317,sourced
+wd-c-Q5211136,dalla-guerra-amorosa-george-frideric-handel,Dalla guerra amorosa,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5211136,sourced
+wd-c-Q3213247,la-transfiguration-de-notre-seigneur-jesus-christ-olivier-messiaen,La Transfiguration de Notre Seigneur Jésus-Christ,,Latin,,modern_20c,1969,1969,,,,,wikidata,http://www.wikidata.org/entity/Q3213247,sourced
+wd-c-Q3507597,first-choral-symphony-gustav-holst,First Choral Symphony,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3507597,sourced
+wd-c-Q1423582,messa-per-rossini-antonio-cagnoni,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q5505606,from-the-bavarian-highlands-edward-elgar,From the Bavarian Highlands,,English,,romantic,1896,1896,,,,,wikidata,http://www.wikidata.org/entity/Q5505606,sourced
+wd-c-Q2053352,flos-campi-ralph-vaughan-williams,Flos Campi,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2053352,sourced
+wd-c-Q5996688,il-canto-sospeso-luigi-nono,Il canto sospeso,,,,modern_20c,1955,1955,,,,,wikidata,http://www.wikidata.org/entity/Q5996688,sourced
+wd-c-Q47006593,who-can-from-joy-refrain-henry-purcell,Who can from joy refrain?,,English,ode,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q47006593,sourced
+wd-c-Q1633609,trionfo-di-afrodite-carl-orff,Trionfo di Afrodite,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1633609,sourced
+wd-c-Q593047,symphony-no-2-alfred-schnittke,Symphony No. 2,,Latin,symphony,modern_20c,1980,1980,,,,,wikidata,http://www.wikidata.org/entity/Q593047,sourced
+wd-c-Q7881886,un-alma-innamorata-george-frideric-handel,Un' alma innamorata,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7881886,sourced
+wd-c-Q7564700,sound-patterns-pauline-oliveros,Sound Patterns,,,,modern_20c,1961,1961,,,,,wikidata,http://www.wikidata.org/entity/Q7564700,sourced
+wd-c-Q5253030,del-bell-idolo-mio-george-frideric-handel,Del bell'idolo mio,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5253030,sourced
+wd-c-Q830876,cantata-profana-bela-bartok,Cantata Profana,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q830876,sourced
+wd-c-Q60315756,missa-pro-pace-wojciech-kilar,Missa pro pace,,Latin,vocal music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q60315756,sourced
+wd-c-Q15629545,abendlied-josef-rheinberger,Abendlied,,German,choral music,romantic,1855,1855,,,,,wikidata,http://www.wikidata.org/entity/Q15629545,sourced
+wd-c-Q1423582,messa-per-rossini-antonio-buzzolla,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q16949660,ave-maria-virgo-serena-josquin-des-prez,Ave Maria ... Virgo serena,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q16949660,sourced
+wd-c-Q767801,cantata-academica-benjamin-britten,Cantata academica,,Latin,cantata,modern_20c,1959,1959,,,,,wikidata,http://www.wikidata.org/entity/Q767801,sourced
+wd-c-Q3307005,messe-de-la-pentecote-olivier-messiaen,Messe de la Pentecôte,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3307005,sourced
+wd-c-Q6481757,lamentaciones-de-jeremias-propheta-alberto-ginastera,Lamentaciones de Jeremias Propheta,,,,modern_20c,1946,1946,,,,,wikidata,http://www.wikidata.org/entity/Q6481757,sourced
+wd-c-Q892166,jesu-meine-freude-bwv-227-johann-sebastian-bach,"Jesu, meine Freude (BWV 227)",,German,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q892166,sourced
+wd-c-Q2182004,mass-in-g-minor-ralph-vaughan-williams,Mass in G minor,,,,modern_20c,1921,1921,,,,,wikidata,http://www.wikidata.org/entity/Q2182004,sourced
+wd-c-Q1318551,jesus-nahm-zu-sich-die-zwolfe-bwv-22-johann-sebastian-bach,"Jesus nahm zu sich die Zwölfe, BWV 22",,German,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1318551,sourced
+wd-c-Q56314595,notte-ch-in-carro-d-ombre-alessandro-scarlatti,Notte ch'in carro d'ombre,,Italian,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q56314595,sourced
+wd-c-Q7831047,tra-le-fiamme-il-consiglio-george-frideric-handel,Tra le fiamme (Il consiglio),,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7831047,sourced
+wd-c-Q7661564,symphony-no-3-karol-szymanowski,Symphony No. 3,,Polish,,romantic,1914,1914,,,,,wikidata,http://www.wikidata.org/entity/Q7661564,sourced
+wd-c-Q119855955,jesu-dulcis-memoria-jesuino-do-monte-carmelo,Jesu dulcis memoria,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855955,sourced
+wd-c-Q105086677,voyage-through-death-to-life-upon-these-shores-anthony-davis,Voyage Through Death to Life Upon These Shores,,English,,modern_20c,1991,1991,,,,,wikidata,http://www.wikidata.org/entity/Q105086677,sourced
+wd-c-Q95833404,the-cloud-messenger-gustav-holst,The Cloud Messenger,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q95833404,sourced
+wd-c-Q111659959,ode-to-joy-aram-khachaturian,Ode to Joy,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111659959,sourced
+wd-c-Q109242624,cantata-a-due-voci-carlo-coccia,Cantata a due voci,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q109242624,sourced
+wd-c-Q117565887,murucututu-oscar-lorenzo-fernandez,Murucututu,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565887,sourced
+wd-c-Q65209536,carae-rosae-respirate-antonio-vivaldi,"Carae rosae, respirate",,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q65209536,sourced
+wd-c-Q117472865,of-the-earth-william-barton,Of the Earth,,,choral music,contemporary_21c,2022,2022,,,,,wikidata,http://www.wikidata.org/entity/Q117472865,sourced
+wd-c-Q65080500,sicut-cervus-giovanni-pierluigi-da-palestrina,Sicut cervus,,Ecclesiastical Latin,motet,renaissance,1584,1584,,,,,wikidata,http://www.wikidata.org/entity/Q65080500,sourced
+wd-c-Q119855817,hino-a-imperatriz-do-brasil-francisco-de-sa-noronha,Hino à Imperatriz do Brasil,,,hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855817,sourced
+wd-c-Q120422661,a-saga-da-terra-gaucha-peca-sinfonica-coral-lycia-de-biase-bidart,"A Saga da Terra Gaúcha, Peça Sinfônica Coral",,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q120422661,sourced
+wd-c-Q119855958,matinas-do-menino-jesus-jesuino-do-monte-carmelo,Matinas do menino Jesus,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855958,sourced
+wd-c-Q109244613,l-aniene-frenato-tiberio-natalucci,L'aniene frenato,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q109244613,sourced
+wd-c-Q116859924,gesang-der-geister-uber-den-wassern-d-538-franz-schubert,"Gesang der Geister über den Wassern, D 538",,German,choral music,classical,1817,1817,,,,,wikidata,http://www.wikidata.org/entity/Q116859924,sourced
+wd-c-Q117565874,himno-de-la-raza-oscar-lorenzo-fernandez,Himno de la raza,,,hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565874,sourced
+wd-c-Q124292216,flos-carmeli-francisco-manuel-da-silva,Flos carmeli,,,chamber music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292216,sourced
+wd-c-Q116455095,introitus-jose-orlando-alves,Introitus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116455095,sourced
+wd-c-Q119855953,hino-sacris-solemniis-jesuino-do-monte-carmelo,Hino sacris solemniis,,,hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855953,sourced
+wd-c-Q117565799,magnificat-leocadio-dos-reis-rayol,Magnificat,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565799,sourced
+wd-c-Q124291713,confitebor-tibi-domini-in-concilio-andre-da-silva-gomes,"Confitebor tibi, Domini ... in concilio",,,psalm,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124291713,sourced
+wd-c-Q117565796,dixit-dominus-leocadio-dos-reis-rayol,Dixit dominus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565796,sourced
+wd-c-Q117565668,ecce-sacerdos-magnus-joao-francisco-da-matta,Ecce sacerdos magnus,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565668,sourced
+wd-c-Q119855956,ladainha-de-nossa-senhora-jesuino-do-monte-carmelo,Ladainha de Nossa Senhora,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855956,sourced
+wd-c-Q124292219,tota-pulchra-francisco-manuel-da-silva,Tota pulchra,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292219,sourced
+wd-c-Q109241870,leandro-johann-simon-mayr,Leandro,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q109241870,sourced
+wd-c-Q124292366,3-moteto-de-dores-joao-francisco-da-matta,3°Moteto de dores,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292366,sourced
+wd-c-Q117031600,symphony-no-3-the-vision-symphony-david-flynn,"Symphony No. 3, 'The Vision Symphony'",,,,contemporary_21c,2019,2019,,,,,wikidata,http://www.wikidata.org/entity/Q117031600,sourced
+wd-c-Q124292370,7-moteto-de-dores-joao-francisco-da-matta,7° Moteto de dores,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292370,sourced
+wd-c-Q123383128,hosanna-to-the-son-of-david-leslie-adams,Hosanna to the Son of David,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q123383128,sourced
+wd-c-Q116246796,sancta-trinitas-unus-deus-antoine-de-fevin,Sancta trinitas unus Deus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116246796,sourced
+wd-c-Q117565902,noturno-das-folhas-soltas-oscar-lorenzo-fernandez,Noturno das folhas soltas,,,nocturne,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565902,sourced
+wd-c-Q117565533,aleluia-para-sabado-santo-francisco-manuel-da-silva,Aleluia para sábado santo,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565533,sourced
+wd-c-Q124291727,credo-antonio-carlos-gomes,Credo,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124291727,sourced
+wd-c-Q124292539,1-moteto-de-dores-8-vozes-manoel-dias-de-oliveira,1° Moteto de dores (8 vozes),,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292539,sourced
+wd-c-Q115246087,matinas-do-espirito-santo-jose-maria-xavier,Matinas do Espírito Santo,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246087,sourced
+wd-c-Q105086676,great-lights-anthony-davis,Great Lights,,no linguistic content,,modern_20c,1996,1996,,,,,wikidata,http://www.wikidata.org/entity/Q105086676,sourced
+wd-c-Q116455049,ave-maria-dimitri-cervo,Ave Maria,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116455049,sourced
+wd-c-Q124292169,il-maledetto-euclides-fonseca,Il maledetto,,,dramatico-musical work,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292169,sourced
+wd-c-Q124292215,vesperas-de-reis-francisco-libanio-colas,Vésperas de Reis,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292215,sourced
+wd-c-Q124292168,canto-patriotico-euclides-fonseca,Canto patriótico,,,hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292168,sourced
+wd-c-Q124292362,laudate-pueri-jesuino-do-monte-carmelo,Laudate Pueri,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292362,sourced
+wd-c-Q115246090,novena-de-nossa-senhora-da-conceicao-jose-maria-xavier,Novena de Nossa Senhora da Conceição,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246090,sourced
+wd-c-Q119855959,procissao-de-palmas-jesuino-do-monte-carmelo,Procissão de Palmas,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855959,sourced
+wd-c-Q124292309,ave-maria-2-henrique-oswald,Ave Maria (2),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292309,sourced
+wd-c-Q124292217,o-salutaris-hostia-francisco-manuel-da-silva,O salutaris hostia,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292217,sourced
+wd-c-Q106432268,anna-karenina-jeno-hubay,Anna Karenina,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q106432268,sourced
+wd-c-Q117565871,epigramas-matinais-oscar-lorenzo-fernandez,Epigramas matinais,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565871,sourced
+wd-c-Q124292751,missa-em-re-maior-paulino-chaves,Missa em ré maior,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292751,sourced
+wd-c-Q124292738,hino-a-instrucao-do-para-2-paulino-chaves,Hino à instrução do Pará (2),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292738,sourced
+wd-c-Q119855960,requiem-jesuino-do-monte-carmelo,Requiem,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855960,sourced
+wd-c-Q117565853,cancoes-da-infancia-op-42-oscar-lorenzo-fernandez,Canções da infância op.42,,,song,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565853,sourced
+wd-c-Q124292367,4-moteto-de-dores-joao-francisco-da-matta,4° Moteto de dores,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292367,sourced
+wd-c-Q116268170,congregati-sunt-philippe-verdelot,Congregati sunt,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116268170,sourced
+wd-c-Q116455150,o-reverso-do-universo-wellington-gomes,O reverso do universo,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116455150,sourced
+wd-c-Q119856071,oficio-de-quinta-feira-santa-jose-maria-xavier,Ofício de Quinta-feira Santa,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119856071,sourced
+wd-c-Q117565927,romanca-op-8-oscar-lorenzo-fernandez,Romança op.8,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565927,sourced
+wd-c-Q122922832,requiem-giacomo-puccini,Requiem,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q122922832,sourced
+wd-c-Q109243758,veianio-matteo-d-amico,Veianio,,,cantata,contemporary_21c,2001,2001,,,,,wikidata,http://www.wikidata.org/entity/Q109243758,sourced
+wd-c-Q115246085,adoramus-te-christe-jose-maria-xavier,Adoramus te christe,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246085,sourced
+wd-c-Q106564491,the-lovers-samuel-barber,The Lovers,,English,cantata,modern_20c,1971,1971,,,,,wikidata,http://www.wikidata.org/entity/Q106564491,sourced
+wd-c-Q116175219,the-infant-king-shena-fraser,The Infant King,,,choral music,modern_20c,1977,1977,,,,,wikidata,http://www.wikidata.org/entity/Q116175219,sourced
+wd-c-Q124292170,leonor-euclides-fonseca,Leonor,,,opera,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292170,sourced
+wd-c-Q124292747,missa-em-re-maior-2-paulino-chaves,Missa em ré maior (2),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292747,sourced
+wd-c-Q119855957,matinas-de-sao-pedro-jesuino-do-monte-carmelo,Matinas de São Pedro,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119855957,sourced
+wd-c-Q119856154,hino-patriotico-da-nacao-portuguesa-marcos-portugal,Hino patriótico da Nação Portuguesa,,,hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q119856154,sourced
+wd-c-Q116953885,cavespell-lissa-meridan,cavespell,,English,choral music,modern_20c,1996,1996,,,,,wikidata,http://www.wikidata.org/entity/Q116953885,sourced
+wd-c-Q124292363,paixao-de-domingo-de-ramos-jesuino-do-monte-carmelo,Paixão de domingo de ramos,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292363,sourced
+wd-c-Q117565523,missa-no1-francisco-libanio-colas,Missa nº1,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117565523,sourced
+wd-c-Q116181639,cantata-a-gaetano-donizetti-amilcare-ponchielli,Cantata a Gaetano Donizetti,,Italian,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116181639,sourced
+wd-c-Q124292739,hino-do-g-e-barao-do-rio-branco-1-paulino-chaves,Hino do G. E. Barão do Rio Branco (1),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292739,sourced
+wd-c-Q120122964,canaan-lycia-de-biase-bidart,Canaan,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q120122964,sourced
+wd-c-Q65119674,babel-igor-stravinsky,Babel,,,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q65119674,sourced
+wd-c-Q124292740,hino-do-g-e-barao-do-rio-branco-2-paulino-chaves,Hino do G. E. Barão do Rio Branco (2),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292740,sourced
+wd-c-Q109243834,angelus-novus-matteo-d-amico,Angelus novus,,,cantata,modern_20c,1992,1992,,,,,wikidata,http://www.wikidata.org/entity/Q109243834,sourced
+wd-c-Q120122979,cantata-de-natal-lycia-de-biase-bidart,Cantata de Natal,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q120122979,sourced
+wd-c-Q96397044,o-sacrum-convivium-olivier-messiaen,O sacrum convivium!,,,,modern_20c,1937,1937,,,,,wikidata,http://www.wikidata.org/entity/Q96397044,sourced
+wd-c-Q116175116,a-boy-was-born-shena-fraser,A Boy was Born,,English,choral music,modern_20c,1989,1989,,,,,wikidata,http://www.wikidata.org/entity/Q116175116,sourced
+wd-c-Q124292540,4-moteto-de-dores-8-vozes-manoel-dias-de-oliveira,4° Moteto de dores (8 vozes),,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292540,sourced
+wd-c-Q124292736,hino-a-instrucao-do-para-1-paulino-chaves,Hino à instrução do Pará (1),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292736,sourced
+wd-c-Q134297393,bethlehem-amy-beach,Bethlehem,,English,choral music,romantic,1893,1893,,,,,wikidata,http://www.wikidata.org/entity/Q134297393,sourced
+wd-c-Q125352410,england-hubert-parry,England,,English,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125352410,sourced
+wd-c-Q135653930,laqueus-contritus-est-jacob-clemens-non-papa,Laqueus contritus est,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653930,sourced
+wd-c-Q135653817,da-pacem-domine-philippe-verdelot,Da pacem domine,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653817,sourced
+wd-c-Q135653817,da-pacem-domine-benedictus-appenzeller,Da pacem domine,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653817,sourced
+wd-c-Q135653887,fuit-homo-missus-a-deo-nicolas-gombert,Fuit homo missus a Deo,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653887,sourced
+wd-c-Q126392074,derelinquit-impius-thomas-tallis,Derelinquit impius,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q126392074,sourced
+wd-c-Q124342738,leonor-1-euclides-fonseca,Leonor (1),,,opera,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342738,sourced
+wd-c-Q132202290,with-prayer-and-supplication-amy-beach,With prayer and supplication,,,religious music,romantic,1891,1891,,,,,wikidata,http://www.wikidata.org/entity/Q132202290,sourced
+wd-c-Q125628112,sequentia-lauda-sion-marcos-portugal,Sequentia Lauda Sion,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125628112,sourced
+wd-c-Q134241501,festival-jubilate-amy-beach,Festival jubilate,,,religious music,romantic,1891,1891,,,,,wikidata,http://www.wikidata.org/entity/Q134241501,sourced
+wd-c-Q136086972,besinnung-richard-strauss,Besinnung,,German,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q136086972,sourced
+wd-c-Q132202158,choral-responses-amy-beach,Choral responses,,English,choral music,romantic,1891,1891,,,,,wikidata,http://www.wikidata.org/entity/Q132202158,sourced
+wd-c-Q124342845,attendite-moteto-no-2-luis-alvares-pinto,Attendite (Moteto nº 2),,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342845,sourced
+wd-c-Q139737881,amen-wilhelm-friedemann-bach,Amen,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q139737881,sourced
+wd-c-Q135653818,da-pacem-domine-in-diebus-nostris-adrian-willaert,Da pacem domine in diebus nostris,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653818,sourced
+wd-c-Q133064426,ruhe-sanft-nach-langem-leiden-christian-ignatius-latrobe,Ruhe sanft nach langem Leiden,,German,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q133064426,sourced
+wd-c-Q135653785,benedicite-dominus-nos-et-ea-quaesumus-gheerkin-de-hondt,Benedicite Dominus nos et ea quaesumus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653785,sourced
+wd-c-Q135654064,surge-petre-et-induete-philippe-verdelot,Surge Petre et induete,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654064,sourced
+wd-c-Q124342774,cena-1-henrique-oswald,Cena 1,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342774,sourced
+wd-c-Q125627871,encomendacao-para-anjinhos-florencio-jose-ferreira-coutinho,Encomendação para anjinhos,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125627871,sourced
+wd-c-Q135654064,surge-petre-et-induete-pierre-moulu,Surge Petre et induete,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654064,sourced
+wd-c-Q125627831,memento-coro-e-orquestra-de-camara-damiao-barbosa-de-araujo,Memento (coro e orquestra de câmara),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125627831,sourced
+wd-c-Q124342846,bajulans-moteto-no-4-luis-alvares-pinto,Bajulans (Moteto nº 4),,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342846,sourced
+wd-c-Q125628107,o-salutaris-hostia-e-tantum-ergo-marcos-portugal,O Salutaris Hostia e Tantum Ergo,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125628107,sourced
+wd-c-Q124343018,missa-em-mi-bemol-presciliano-silva,Missa em mi bemol,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124343018,sourced
+wd-c-Q135654102,vox-dicentis-clama-gheerkin-de-hondt,Vox dicentis clama,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654102,sourced
+wd-c-Q125628106,missa-breve-marcos-portugal,Missa breve,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125628106,sourced
+wd-c-Q135653959,musae-jovis-ter-maximi-benedictus-appenzeller,Musae Jovis ter maximi,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653959,sourced
+wd-c-Q124342777,elegia-heroica-a-a-nepomuceno-henrique-oswald,Elegia heróica a A. Nepomuceno,,,elegy,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342777,sourced
+wd-c-Q135653911,inclina-domine-gheerkin-de-hondt,Inclina Domine,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653911,sourced
+wd-c-Q124342847,jerusalem-surge-moteto-no-3-luis-alvares-pinto,Jerusalem surge (Moteto nº 3),,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342847,sourced
+wd-c-Q130233553,sing-o-daughter-of-sion-anthem-for-whit-sunday-thomas-scarisbrick,Sing o Daughter of Sion. Anthem for Whit-Sunday,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q130233553,sourced
+wd-c-Q125628104,haec-dies-marcos-portugal,Haec dies,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125628104,sourced
+wd-c-Q133884767,gefriolsae-me-thomas-ades,Gefriolsae me,,Old English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q133884767,sourced
+wd-c-Q135653922,je-prens-en-gre-le-dure-mort-clement-janequin,Je prens en gre le dure mort,,French,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653922,sourced
+wd-c-Q135654018,quam-pulchra-est-philippe-verdelot,Quam pulchra est,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654018,sourced
+wd-c-Q128270954,domini-est-terra-benedictus-appenzeller,Domini est terra,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q128270954,sourced
+wd-c-Q126390676,absterge-domine-thomas-tallis,Absterge Domine,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q126390676,sourced
+wd-c-Q135220161,o-quam-pulchra-es-amica-mea-heinrich-schutz,"O quam pulchra es, amica mea",,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135220161,sourced
+wd-c-Q135654033,sancta-et-immaculata-nicolas-gombert,Sancta et immaculata,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654033,sourced
+wd-c-Q135654064,surge-petre-et-induete-nicolas-gombert,Surge Petre et induete,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654064,sourced
+wd-c-Q135653836,dulces-exuviae-dum-fata-deusque-adrian-willaert,Dulces exuviae dum fata Deusque,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653836,sourced
+wd-c-Q135653930,laqueus-contritus-est-nicolas-gombert,Laqueus contritus est,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653930,sourced
+wd-c-Q135653925,jubilate-deo-omnis-terra-gheerkin-de-hondt,Jubilate Deo omnis terra,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653925,sourced
+wd-c-Q125355344,st-matthew-passion-melchior-vulpius,St. Matthew Passion,,German,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125355344,sourced
+wd-c-Q130467659,abide-with-me-william-henry-monk,Abide with me,,English,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q130467659,sourced
+wd-c-Q124342848,o-vos-omnes-moteto-no-7-luis-alvares-pinto,O vos omnes (Moteto nº 7),,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342848,sourced
+wd-c-Q133131977,halleluja-op-63-christian-heinrich-rinck,Halleluja Op. 63,,German,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q133131977,sourced
+wd-c-Q124342843,vogar-vogar-luigi-maria-smido,"Vogar, vogar",,,barcarolle,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342843,sourced
+wd-c-Q132202248,nunc-dimittis-amy-beach,Nunc dimittis,,,religious music,romantic,1891,1891,,,,,wikidata,http://www.wikidata.org/entity/Q132202248,sourced
+wd-c-Q124342844,adoramus-te-christe-moteto-no-5-luis-alvares-pinto,Adoramus te Christe (Moteto nº 5),,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342844,sourced
+wd-c-Q139737882,alleluja-wilhelm-friedemann-bach,Alleluja,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q139737882,sourced
+wd-c-Q125627879,te-deum-francisco-manuel-da-silva,Te Deum,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125627879,sourced
+wd-c-Q125627746,kyrie-da-missa-perdida-antonio-carlos-gomes,Kyrie da missa perdida,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125627746,sourced
+wd-c-Q132202319,peace-i-leave-with-you-amy-beach,Peace I leave with you,,,religious music,romantic,1891,1891,,,,,wikidata,http://www.wikidata.org/entity/Q132202319,sourced
+wd-c-Q124342851,te-deum-laudamus-luis-alvares-pinto,Te Deum laudamus,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342851,sourced
+wd-c-Q133574004,euch-ist-heute-der-heiland-geboren-johann-friedrich-reichardt,Euch ist heute der Heiland geboren,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q133574004,sourced
+wd-c-Q133467852,victor-io-salve-adrian-willaert,"Victor io, salve",,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q133467852,sourced
+wd-c-Q124342849,pater-mi-moteto-no-1-luis-alvares-pinto,Pater mi (Moteto nº 1),,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342849,sourced
+wd-c-Q135653806,considerant-que-par-droite-mesure-le-tout-benedictus-appenzeller,Considerant que par droite mesure le tout,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653806,sourced
+wd-c-Q124342758,matinas-de-nossa-senhora-conceicao-francisco-manuel-da-silva,Matinas de Nossa Senhora Conceição,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342758,sourced
+wd-c-Q124292753,missa-em-re-maior-1-paulino-chaves,Missa em ré maior (1),,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292753,sourced
+wd-c-Q135654035,sancte-barbe-mon-con-mon-compere-clement-janequin,Sancte Barbe mon con mon compere,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654035,sourced
+wd-c-Q135654049,si-oblitus-fuero-jacob-obrecht,Si oblitus fuero,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654049,sourced
+wd-c-Q136353630,o-nata-lux-thomas-tallis,O nata lux,,Latin,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q136353630,sourced
+wd-c-Q135971873,motets-antoine-busnois,Motets,,medieval Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135971873,sourced
+wd-c-Q135654073,tanto-tempore-vobiscum-sum-et-non-cognovistis-philippe-verdelot,Tanto tempore vobiscum sum et non cognovistis,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654073,sourced
+wd-c-Q125627948,viva-giorgetti-henrique-oswald,Viva Giorgetti,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125627948,sourced
+wd-c-Q139737879,heilig-ist-gott-der-herr-zebaoth-wilhelm-friedemann-bach,"Heilig ist Gott, der Herr Zebaoth",,German,,classical,1752,1752,,,,,wikidata,http://www.wikidata.org/entity/Q139737879,sourced
+wd-c-Q135653922,je-prens-en-gre-le-dure-mort-jacob-clemens-non-papa,Je prens en gre le dure mort,,French,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653922,sourced
+wd-c-Q124342754,te-deum-alternado-antonio-francisco-braga,Te Deum alternado,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342754,sourced
+wd-c-Q124342850,popule-meus-moteto-no-6-luis-alvares-pinto,Popule meus (Moteto nº 6),,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124342850,sourced
+wd-c-Q135653840,dum-penderet-petrus-in-cruce-gheerkin-de-hondt,Dum penderet Petrus in cruce,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653840,sourced
+wd-c-Q111988425,responsorio-para-sao-pedro-de-alcantara-pedro-i-of-brazil,Responsório para São Pedro de Alcântara,,,responsory,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111988425,sourced
+wd-c-Q135654033,sancta-et-immaculata-nicolle-des-celliers-de-hesdin,Sancta et immaculata,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654033,sourced
+wd-c-Q111988431,sub-tuum-praesidium-pedro-i-of-brazil,Sub tuum praesidium,,,Classicism,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111988431,sourced
+wd-c-Q128270954,domini-est-terra-josquin-des-prez,Domini est terra,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q128270954,sourced
+wd-c-Q60791950,in-memoriam-to-the-martyrs-of-babi-yar-dmytro-klebanov,In Memoriam to the Martyrs of Babi Yar,,,,modern_20c,1945,1945,,,,,wikidata,http://www.wikidata.org/entity/Q60791950,sourced
+wd-c-Q385094,a-ceremony-of-carols-benjamin-britten,A Ceremony of Carols,,,,modern_20c,1942,1942,,,,,wikidata,http://www.wikidata.org/entity/Q385094,sourced
+wd-c-Q1122361,choral-fantasy-ludwig-van-beethoven,Choral Fantasy,,German,,classical,1808,1808,,,,,wikidata,http://www.wikidata.org/entity/Q1122361,sourced
+wd-c-Q113903857,five-flower-songs-benjamin-britten,Five Flower Songs,,English,,modern_20c,1950,1950,,,,,wikidata,http://www.wikidata.org/entity/Q113903857,sourced
+wd-c-Q27942891,wie-soll-ich-dich-empfangen-johann-sebastian-bach,Wie soll ich dich empfangen,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q27942891,sourced
+wd-c-Q1423582,messa-per-rossini-alessandro-nini,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q111988429,credo-in-unum-deum-pedro-i-of-brazil,Credo in unum Deum,,,Classicism,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111988429,sourced
+wd-c-Q270853,symphony-no-8-gustav-mahler,Symphony No. 8,,,symphony,romantic,1907,1907,,,,,wikidata,http://www.wikidata.org/entity/Q270853,sourced
+wd-c-Q866713,mass-no-2-franz-schubert,Mass No. 2,,,,classical,1815,1815,,,,,wikidata,http://www.wikidata.org/entity/Q866713,sourced
+wd-c-Q97335157,sardana-dels-rajolers-jose-maria-ventura-casas,Sardana dels Rajolers,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q97335157,sourced
+wd-c-Q1041951,schicksalslied-johannes-brahms,Schicksalslied,,German,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1041951,sourced
+wd-c-Q111988631,hino-a-d-joao-pedro-i-of-brazil,Hino a D. João,,,hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111988631,sourced
+wd-c-Q442416,nanie-johannes-brahms,Nänie,,German,nenia,romantic,1880,1880,,,,,wikidata,http://www.wikidata.org/entity/Q442416,sourced
+wd-c-Q135653922,je-prens-en-gre-le-dure-mort-rogier-pathie,Je prens en gre le dure mort,,French,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653922,sourced
+wd-c-Q65081324,trois-chansons-claude-debussy,Trois Chansons,,French,choral music,romantic,1908,1908,,,,,wikidata,http://www.wikidata.org/entity/Q65081324,sourced
+wd-c-Q16655988,job-luigi-dallapiccola,Job,,Italian,mystery play,modern_20c,1950,1950,,,,,wikidata,http://www.wikidata.org/entity/Q16655988,sourced
+wd-c-Q1423582,messa-per-rossini-teodulo-mabellini,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q27942905,ach-mein-herzliebes-jesulein-johann-sebastian-bach,Ach mein herzliebes Jesulein,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q27942905,sourced
+wd-c-Q135220161,o-quam-pulchra-es-amica-mea-jean-mouton,"O quam pulchra es, amica mea",,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135220161,sourced
+wd-c-Q108293451,geistliches-lied-johannes-brahms,Geistliches Lied,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108293451,sourced
+wd-c-Q135654064,surge-petre-et-induete-jean-mouton,Surge Petre et induete,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654064,sourced
+wd-c-Q135654049,si-oblitus-fuero-ninot-le-petit,Si oblitus fuero,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654049,sourced
+wd-c-Q111988424,missa-in-honorem-leone-duodecimo-pedro-i-of-brazil,Missa in honorem Leone Duodecimo,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111988424,sourced
+wd-c-Q1938581,misa-tango-luis-bacalov,Misa Tango,,Spanish,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1938581,sourced
+wd-c-Q12162372,trois-chansons-ravel-maurice-ravel,Trois Chansons (Ravel),,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q12162372,sourced
+wd-c-Q114859739,missa-de-nossa-senhora-para-8-de-dezembro-jose-mauricio-nunes-garcia,Missa de Nossa Senhora para 8 de dezembro,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114859739,sourced
+wd-c-Q54615635,collector-et-medicus-roberto-brambilla,Collector et Medicus,,,contemporary classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q54615635,sourced
+wd-c-Q7740251,the-hope-frederik-magle,The Hope,,,,contemporary_21c,2001,2001,,,,,wikidata,http://www.wikidata.org/entity/Q7740251,sourced
+wd-c-Q106688427,o-fortuna-carl-orff,O Fortuna,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q106688427,sourced
+wd-c-Q6784054,mass-in-e-flat-major-amy-beach,Mass in E-flat major,,,,romantic,1890,1890,,,,,wikidata,http://www.wikidata.org/entity/Q6784054,sourced
+wd-c-Q1192046,psalm-42-felix-mendelssohn,Psalm 42,,German,,romantic,1838,1838,,,,,wikidata,http://www.wikidata.org/entity/Q1192046,sourced
+wd-c-Q104602850,iv-finale-ludwig-van-beethoven,IV. Finale,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q104602850,sourced
+wd-c-Q57960471,responsories-max-reger,Responsories,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q57960471,sourced
+wd-c-Q110733469,nau-bens-hald-i-sebastian-schwab,Nau bens hald i,,,opera,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q110733469,sourced
+wd-c-Q7768565,the-testament-of-freedom-randall-thompson,The Testament of Freedom,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7768565,sourced
+wd-c-Q5183805,credo-antonio-vivaldi,Credo,,Latin,Baroque music,baroque,1713,1713,,,,,wikidata,http://www.wikidata.org/entity/Q5183805,sourced
+wd-c-Q135654035,sancte-barbe-mon-con-mon-compere-pierre-passereau,Sancte Barbe mon con mon compere,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654035,sourced
+wd-c-Q135220161,o-quam-pulchra-es-amica-mea-johannes-lupi,"O quam pulchra es, amica mea",,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135220161,sourced
+wd-c-Q1865482,missa-brevis-benjamin-britten,Missa Brevis,,,,modern_20c,1959,1959,,,,,wikidata,http://www.wikidata.org/entity/Q1865482,sourced
+wd-c-Q135654018,quam-pulchra-est-johannes-lupi,Quam pulchra est,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654018,sourced
+wd-c-Q3705785,der-glorreiche-augenblick-op-136-ludwig-van-beethoven,"Der glorreiche Augenblick, Op. 136",,German,,classical,1814,1814,,,,,wikidata,http://www.wikidata.org/entity/Q3705785,sourced
+wd-c-Q1423582,messa-per-rossini-carlo-pedrotti,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q1423582,messa-per-rossini-carlo-coccia,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q1423582,messa-per-rossini-lauro-rossi,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q6452499,kyrie-in-g-minor-rv-587-antonio-vivaldi,Kyrie in G minor (RV 587),,,Christian music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q6452499,sourced
+wd-c-Q112336811,requiem-robert-e-stansfield-cudworth,Requiem,,Latin,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q112336811,sourced
+wd-c-Q28428426,i-m-gonna-sing-til-the-spirit-move-in-my-heart-traditional,I’m Gonna Sing ‘Til The Spirit Move In My Heart,,English,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q28428426,sourced
+wd-c-Q111988421,te-deum-laudamus-pedro-i-of-brazil,Te Deum Laudamus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111988421,sourced
+wd-c-Q135654035,sancte-barbe-mon-con-mon-compere-jean-maillard,Sancte Barbe mon con mon compere,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654035,sourced
+wd-c-Q1423582,messa-per-rossini-giuseppe-verdi,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q1423582,messa-per-rossini-raimondo-boucheron,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q128270954,domini-est-terra-jheronimus-vinders,Domini est terra,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q128270954,sourced
+wd-c-Q135653922,je-prens-en-gre-le-dure-mort-josquin-baston,Je prens en gre le dure mort,,French,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653922,sourced
+wd-c-Q1423582,messa-per-rossini-federico-ricci,Messa per Rossini,,Latin,church music,romantic,1869,1869,,,,,wikidata,http://www.wikidata.org/entity/Q1423582,sourced
+wd-c-Q116268170,congregati-sunt-claudin-de-sermisy,Congregati sunt,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116268170,sourced
+wd-c-Q135220161,o-quam-pulchra-es-amica-mea-ducrocq,"O quam pulchra es, amica mea",,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135220161,sourced
+wd-c-Q11989,symphony-no-9-ludwig-van-beethoven,Symphony No. 9,,German,,romantic,1824,1824,,,,,wikidata,http://www.wikidata.org/entity/Q11989,sourced
+wd-c-Q135653973,osculetur-me-osculo-oris-sui-quia-meliora-ecce-video-caelos-apertos-19-2-nicolaes-craen,Osculetur me osculo oris sui quia meliora (= Ecce video caelos apertos 19.2),,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653973,sourced
+wd-c-Q130708763,le-printemps-claude-debussy,Le Printemps,,French,choral music,romantic,1882,1882,,,,,wikidata,http://www.wikidata.org/entity/Q130708763,sourced
+wd-c-Q135653962,nisi-dominus-guillaume-le-heurteur,Nisi Dominus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653962,sourced
+wd-c-Q135654082,tua-est-potentia-tuum-regnum-dominus-josquin-des-prez,Tua est potentia tuum regnum Dominus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654082,sourced
+wd-c-Q140196502,suite-for-male-chorus-orasho-michiru-oshima,"Suite for Male Chorus ""Orasho""",,Japanese,choral music,modern_20c,1982,1982,,,,,wikidata,http://www.wikidata.org/entity/Q140196502,sourced
+wd-c-Q124292212,motetos-francisco-libanio-colas,Motetos,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292212,sourced
+wd-c-Q115246030,matinas-de-natal-joao-de-deus-de-castro-lobo,Matinas de Natal,,,responsory,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246030,sourced
+wd-c-Q114872208,beatam-me-dicent-anonimo-obras-pertencentes-ao-museu-da-musica-de-mariana-mg,Beatam me dicent,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872208,sourced
+wd-c-Q135654059,spes-salutis-pacis-johannes-lupi,Spes salutis pacis,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654059,sourced
+wd-c-Q132197670,journeys-ben-johnston,Journeys,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q132197670,sourced
+wd-c-Q135653828,descendit-angelus-domini-john-of-holland,Descendit angelus domini,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653828,sourced
+wd-c-Q114872216,ofertorio-de-nossa-senhora-da-assuncao-anonimo-obras-pertencentes-ao-museu-da-musica-de-mariana-,Ofertório de Nossa Senhora da Assunção,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872216,sourced
+wd-c-Q114872212,matinas-do-natal-anonimo-obras-pertencentes-ao-museu-da-musica-de-mariana-mg,Matinas do Natal,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872212,sourced
+wd-c-Q135653973,osculetur-me-osculo-oris-sui-quia-meliora-ecce-video-caelos-apertos-19-2-josquin-des-prez,Osculetur me osculo oris sui quia meliora (= Ecce video caelos apertos 19.2),,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653973,sourced
+wd-c-Q115246032,plorans-ploravit-joao-de-deus-de-castro-lobo,Plorans ploravit,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246032,sourced
+wd-c-Q115245954,salve-regina-jeronimo-de-sousa-queiros,Salve Regina,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115245954,sourced
+wd-c-Q135654082,tua-est-potentia-tuum-regnum-dominus-jean-mouton,Tua est potentia tuum regnum Dominus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654082,sourced
+wd-c-Q114872209,gradual-e-ofertorio-de-quinta-feira-santa-anonimo-obras-pertencentes-ao-museu-da-musica-de-maria,Gradual e ofertório de quinta-feira santa,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872209,sourced
+wd-c-Q130244252,invocation-claude-debussy,Invocation,,French,choral music,romantic,1883,1883,,,,,wikidata,http://www.wikidata.org/entity/Q130244252,sourced
+wd-c-Q141600884,mailied-felix-mendelssohn,Mailied,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q141600884,sourced
+wd-c-Q135654106,vultum-tuum-josquin-des-prez,Vultum tuum,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654106,sourced
+wd-c-Q124292364,1-moteto-de-dores-joao-francisco-da-matta,1° Moteto de dores,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292364,sourced
+wd-c-Q134238390,the-minstrel-and-the-king-amy-beach,The minstrel and the king,,English,secular music,romantic,1890,1890,,,,,wikidata,http://www.wikidata.org/entity/Q134238390,sourced
+wd-c-Q115246076,congratulamini-mihi-emerico-lobo-de-mesquita,Congratulamini mihi,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246076,sourced
+wd-c-Q133278284,qui-habitat-josquin-des-prez,Qui habitat,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q133278284,sourced
+wd-c-Q139494218,motets-johannes-brassart,Motets,,medieval Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q139494218,sourced
+wd-c-Q132202363,the-little-brown-bee-amy-beach,The little brown bee,,English,secular music,romantic,1891,1891,,,,,wikidata,http://www.wikidata.org/entity/Q132202363,sourced
+wd-c-Q135653962,nisi-dominus-jean-l-heritier,Nisi Dominus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653962,sourced
+wd-c-Q135653801,christus-resurgens-jean-richafort,Christus resurgens,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653801,sourced
+wd-c-Q131137115,la-source-lili-boulanger,La Source,,French,choral music,romantic,1912,1912,,,,,wikidata,http://www.wikidata.org/entity/Q131137115,sourced
+wd-c-Q115246078,motetos-e-miserere-para-a-procissao-dos-passos-emerico-lobo-de-mesquita,Motetos e Miserere para a Procissão dos Passos,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246078,sourced
+wd-c-Q115246027,pange-lingua-corporis-jesuino-do-monte-carmelo,Pange lingua...corporis,,,hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246027,sourced
+wd-c-Q135220175,propter-gravamen-et-tormentum-loyset-compere,Propter gravamen et tormentum,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135220175,sourced
+wd-c-Q135653801,christus-resurgens-jean-mouton,Christus resurgens,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653801,sourced
+wd-c-Q135653889,gaude-barbara-beata-jean-mouton,Gaude Barbara beata,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653889,sourced
+wd-c-Q135653910,in-illo-tempore-maria-magdalena-josquin-des-prez,In illo tempore Maria Magdalena,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653910,sourced
+wd-c-Q131108932,soleils-de-septembre-lili-boulanger,Soleils de septembre,,French,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q131108932,sourced
+wd-c-Q124292365,2-moteto-de-dores-joao-francisco-da-matta,2° Moteto de dores,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292365,sourced
+wd-c-Q131819676,sonnets-of-desolation-ben-johnston,Sonnets of Desolation,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q131819676,sourced
+wd-c-Q131422778,fifty-nifty-united-states-ray-charles,Fifty Nifty United States,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q131422778,sourced
+wd-c-Q135654021,quem-dicunt-homines-jean-richafort,Quem dicunt homines,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654021,sourced
+wd-c-Q135653910,in-illo-tempore-maria-magdalena-jean-mouton,In illo tempore Maria Magdalena,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653910,sourced
+wd-c-Q135653804,congratulamini-mihi-omnes-jean-le-brun,Congratulamini mihi omnes,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653804,sourced
+wd-c-Q115246073,beata-mater-emerico-lobo-de-mesquita,Beata Mater,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246073,sourced
+wd-c-Q131636163,visions-and-spels-ben-johnston,Visions and Spels,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q131636163,sourced
+wd-c-Q114859740,missa-mimosa-jose-mauricio-nunes-garcia,Missa mimosa,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114859740,sourced
+wd-c-Q135653804,congratulamini-mihi-omnes-josquin-des-prez,Congratulamini mihi omnes,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653804,sourced
+wd-c-Q131675297,rose-ben-johnston,Rose,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q131675297,sourced
+wd-c-Q131703029,mass-ben-johnston,Mass,,Ancient Greek,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q131703029,sourced
+wd-c-Q135653977,pater-peccavi-in-caelum-jean-conseil,Pater peccavi in caelum,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653977,sourced
+wd-c-Q115246081,te-deum-emerico-lobo-de-mesquita,Te Deum,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246081,sourced
+wd-c-Q135653976,panis-quem-ego-dabo-lupus-hellinck,Panis quem ego dabo,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653976,sourced
+wd-c-Q135653987,philomena-prima-temporis-jean-richafort,Philomena prima temporis,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653987,sourced
+wd-c-Q135653804,congratulamini-mihi-omnes-jean-richafort,Congratulamini mihi omnes,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653804,sourced
+wd-c-Q141395788,adieu-a-l-engiadina-theodor-gaugler,Adieu a l'Engiadina,,Romansh,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q141395788,sourced
+wd-c-Q115246026,o-salutaris-hostia-jesuino-do-monte-carmelo,O salutaris hostia,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246026,sourced
+wd-c-Q114872210,invitatorio-e-jaculatoria-da-novena-de-nossa-senhora-da-conceicao-anonimo-obras-pertencentes-ao-,Invitatório e jaculatória da novena de Nossa Senhora da Conceição,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872210,sourced
+wd-c-Q142251420,the-bells-for-male-chorus-a-cappella-1984-tokuhide-niimi,"The Bells, for Male Chorus a cappella (1984)",,English,choral music,modern_20c,1984,1984,,,,,wikidata,http://www.wikidata.org/entity/Q142251420,sourced
+wd-c-Q124292368,5-moteto-de-dores-joao-francisco-da-matta,5° Moteto de dores,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292368,sourced
+wd-c-Q133891833,oh-thou-who-didst-with-pitfall-and-with-gin-thomas-ades,"Oh thou, who didst with pitfall and with gin",,Old English,a cappella,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q133891833,sourced
+wd-c-Q130970022,renouveau-lili-boulanger,Renouveau,,French,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q130970022,sourced
+wd-c-Q115246024,vide-domine-quoniam-tribulor-jeronimo-de-sousa-queiros,"Vide Domine, quoniam tribulor",,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246024,sourced
+wd-c-Q115246079,stabat-mater-emerico-lobo-de-mesquita,Stabat Mater,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246079,sourced
+wd-c-Q135653962,nisi-dominus-claudin-de-sermisy,Nisi Dominus,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653962,sourced
+wd-c-Q131138323,pendant-la-tempete-lili-boulanger,Pendant la tempête,,French,choral music,romantic,1912,1912,,,,,wikidata,http://www.wikidata.org/entity/Q131138323,sourced
+wd-c-Q114872215,novena-de-nossa-senhora-da-conceicao-anonimo-obras-pertencentes-ao-museu-da-musica-de-mariana-mg,Novena de Nossa Senhora da Conceição,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872215,sourced
+wd-c-Q131107967,sous-bois-lili-boulanger,Sous-bois,,French,choral music,romantic,1911,1911,,,,,wikidata,http://www.wikidata.org/entity/Q131107967,sourced
+wd-c-Q136304870,wandrers-sturmlied-richard-strauss,Wandrers Sturmlied,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q136304870,sourced
+wd-c-Q115246070,antifona-de-nossa-senhora-salve-regina-emerico-lobo-de-mesquita,Antífona de Nossa Senhora - Salve Regina,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246070,sourced
+wd-c-Q115246071,ave-regina-c-lorum-emerico-lobo-de-mesquita,Ave Regina cælorum,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246071,sourced
+wd-c-Q138649407,choral-poem-in-awa-minoru-miki,Choral Poem in Awa,,Japanese,choral music,modern_20c,1962,1962,,,,,wikidata,http://www.wikidata.org/entity/Q138649407,sourced
+wd-c-Q114872214,miserere-anonimo-obras-pertencentes-ao-museu-da-musica-de-mariana-mg,Miserere,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872214,sourced
+wd-c-Q130914166,les-sirenes-lili-boulanger,Les Sirènes,,French,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q130914166,sourced
+wd-c-Q124292369,6-moteto-de-dores-joao-francisco-da-matta,6° Moteto de dores,,,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124292369,sourced
+wd-c-Q135653847,emendemus-in-melius-jean-richafort,Emendemus in melius,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653847,sourced
+wd-c-Q2272704,i-ve-got-a-feeling-paul-mccartney,I've Got a Feeling,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2272704,sourced
+wd-c-Q210409,i-want-you-she-s-so-heavy-paul-mccartney,I Want You (She's So Heavy),,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q210409,sourced
+wd-c-Q1162390,hungarian-coronation-mass-franz-liszt,Hungarian Coronation Mass,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1162390,sourced
+wd-c-Q201940,led-zeppelin-iv-robert-plant,Led Zeppelin IV,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q201940,sourced
+wd-c-Q1089702,it-s-late-brian-may,It's Late,,English,traditional heavy metal,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1089702,sourced
+wd-c-Q201940,led-zeppelin-iv-jimmy-page,Led Zeppelin IV,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q201940,sourced
+wd-c-Q1166204,la-grange-frank-beard,La Grange,,English,Southern rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1166204,sourced
+wd-c-Q1426279,get-back-john-lennon,Get Back,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1426279,sourced
+wd-c-Q1139219,crazy-steven-tyler,Crazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1139219,sourced
+wd-c-Q2078599,don-t-let-me-down-paul-mccartney,Don't Let Me Down,,English,popular music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2078599,sourced
+wd-c-Q1102097,jumbo-barry-gibb,Jumbo,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1102097,sourced
+wd-c-Q1507914,i-m-so-tired-lennon-mccartney,I'm So Tired,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1507914,sourced
+wd-c-Q2078599,don-t-let-me-down-john-lennon,Don't Let Me Down,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2078599,sourced
+wd-c-Q2095265,the-letter-wayne-carson,The Letter,,English,pop rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2095265,sourced
+wd-c-Q1166204,la-grange-billy-gibbons,La Grange,,English,Southern rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1166204,sourced
+wd-c-Q546819,old-brown-shoe-george-harrison,Old Brown Shoe,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q546819,sourced
+wd-c-Q478928,the-house-of-the-rising-sun-traditional,The House of the Rising Sun,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q478928,sourced
+wd-c-Q743533,strange-brew-gail-collins,Strange Brew,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q743533,sourced
+wd-c-Q1166204,la-grange-dusty-hill,La Grange,,English,Southern rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1166204,sourced
+wd-c-Q643423,whole-lotta-love-robert-plant,Whole Lotta Love,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q643423,sourced
+wd-c-Q643423,whole-lotta-love-jimmy-page,Whole Lotta Love,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q643423,sourced
+wd-c-Q2030118,when-the-levee-breaks-john-bonham,When the Levee Breaks,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2030118,sourced
+wd-c-Q743533,strange-brew-eric-clapton,Strange Brew,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q743533,sourced
+wd-c-Q1812815,tumbling-dice-mick-jagger,Tumbling Dice,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1812815,sourced
+wd-c-Q1426279,get-back-paul-mccartney,Get Back,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1426279,sourced
+wd-c-Q251934,one-scotch-one-bourbon-one-beer-rudy-toombs,"One Scotch, One Bourbon, One Beer",,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q251934,sourced
+wd-c-Q1507914,i-m-so-tired-john-lennon,I'm So Tired,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1507914,sourced
+wd-c-Q2315826,yer-blues-john-lennon,Yer Blues,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2315826,sourced
+wd-c-Q746775,i-feel-free-jack-bruce,I Feel Free,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q746775,sourced
+wd-c-Q210409,i-want-you-she-s-so-heavy-john-lennon,I Want You (She's So Heavy),,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q210409,sourced
+wd-c-Q743533,strange-brew-felix-pappalardi,Strange Brew,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q743533,sourced
+wd-c-Q636247,pigs-three-different-ones-roger-waters,Pigs (Three Different Ones),,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q636247,sourced
+wd-c-Q1139219,crazy-joe-perry,Crazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1139219,sourced
+wd-c-Q368735,with-a-little-help-from-my-friends-john-lennon,With a Little Help from My Friends,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q368735,sourced
+wd-c-Q1809189,albatross-peter-green,Albatross,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1809189,sourced
+wd-c-Q1366458,es-ist-ein-ros-entsprungen-jan-sandstrom,Es ist ein Ros entsprungen,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1366458,sourced
+wd-c-Q201940,led-zeppelin-iv-john-paul-jones,Led Zeppelin IV,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q201940,sourced
+wd-c-Q643423,whole-lotta-love-john-bonham,Whole Lotta Love,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q643423,sourced
+wd-c-Q1139219,crazy-desmond-child,Crazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1139219,sourced
+wd-c-Q917997,voodoo-child-jimi-hendrix,Voodoo Child,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q917997,sourced
+wd-c-Q201940,led-zeppelin-iv-john-bonham,Led Zeppelin IV,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q201940,sourced
+wd-c-Q1319850,the-torture-never-stops-frank-zappa,The Torture Never Stops,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1319850,sourced
+wd-c-Q2072824,dig-a-pony-john-lennon,Dig a Pony,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2072824,sourced
+wd-c-Q2072824,dig-a-pony-paul-mccartney,Dig a Pony,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2072824,sourced
+wd-c-Q1669968,she-s-like-the-wind-stacy-widelitz,She's Like the Wind,,English,soft rock,modern_20c,1987,1987,,,,,wikidata,http://www.wikidata.org/entity/Q1669968,sourced
+wd-c-Q2272704,i-ve-got-a-feeling-john-lennon,I've Got a Feeling,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2272704,sourced
+wd-c-Q1056018,how-many-more-times-jimmy-page,How Many More Times,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1056018,sourced
+wd-c-Q368735,with-a-little-help-from-my-friends-paul-mccartney,With a Little Help from My Friends,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q368735,sourced
+wd-c-Q1938941,missa-brevis-joseph-haydn,Missa brevis,,,,baroque,1749,1749,,,,,wikidata,http://www.wikidata.org/entity/Q1938941,sourced
+wd-c-Q1102097,jumbo-maurice-gibb,Jumbo,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1102097,sourced
+wd-c-Q1507914,i-m-so-tired-paul-mccartney,I'm So Tired,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1507914,sourced
+wd-c-Q1669968,she-s-like-the-wind-patrick-swayze,She's Like the Wind,,English,soft rock,modern_20c,1987,1987,,,,,wikidata,http://www.wikidata.org/entity/Q1669968,sourced
+wd-c-Q1095561,moby-dick-john-bonham,Moby Dick,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1095561,sourced
+wd-c-Q1812815,tumbling-dice-keith-richards,Tumbling Dice,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1812815,sourced
+wd-c-Q1102097,jumbo-robin-gibb,Jumbo,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1102097,sourced
+wd-c-Q277807,voodoo-child-slight-return-jimi-hendrix,Voodoo Child (Slight Return),,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q277807,sourced
+wd-c-Q2272693,since-i-ve-been-loving-you-jimmy-page,Since I've Been Loving You,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2272693,sourced
+wd-c-Q643423,whole-lotta-love-john-paul-jones,Whole Lotta Love,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q643423,sourced
+wd-c-Q108294195,beer-drinkers-hell-raisers-frank-beard,Beer Drinkers & Hell Raisers,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108294195,sourced
+wd-c-Q135971837,messes-antoine-busnois,Messes,,medieval Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135971837,sourced
+wd-c-Q125628105,missa-a-4-marcos-portugal,Missa a 4,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q125628105,sourced
+wd-c-Q135653812,cum-sancto-spiritu-josquin-des-prez,Cum sancto spiritu,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653812,sourced
+wd-c-Q124315699,benedictus-dominus-deus-israel-johannes-lupi,Benedictus Dominus Deus Israel,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124315699,sourced
+wd-c-Q124315699,benedictus-dominus-deus-israel-gheerkin-de-hondt,Benedictus Dominus Deus Israel,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124315699,sourced
+wd-c-Q140573817,one-vision-brian-may,One Vision,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140573817,sourced
+wd-c-Q135654079,tua-est-potentia-jean-mouton,Tua est potentia,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135654079,sourced
+wd-c-Q107174534,in-from-the-storm-jimi-hendrix,In From the Storm,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q107174534,sourced
+wd-c-Q108294195,beer-drinkers-hell-raisers-dusty-hill,Beer Drinkers & Hell Raisers,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108294195,sourced
+wd-c-Q124315699,benedictus-dominus-deus-israel-jean-conseil,Benedictus Dominus Deus Israel,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124315699,sourced
+wd-c-Q126392153,domine-quis-habitabit-thomas-tallis,Domine quis habitabit,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q126392153,sourced
+wd-c-Q124310170,pleni-sunt-coeli-giovanni-pierluigi-da-palestrina,Pleni sunt coeli,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124310170,sourced
+wd-c-Q108294195,beer-drinkers-hell-raisers-billy-gibbons,Beer Drinkers & Hell Raisers,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108294195,sourced
+wd-c-Q135653802,christus-resurgens-mass-ordinary-adrian-willaert,Christus resurgens (mass ordinary),,Greek,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653802,sourced
+wd-c-Q135653888,gaude-barbara-adrian-willaert,Gaude Barbara,,Greek,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653888,sourced
+wd-c-Q8017654,legs-dusty-hill,Legs,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q8017654,sourced
+wd-c-Q7619148,stoned-keith-richards,Stoned,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7619148,sourced
+wd-c-Q5565650,give-it-up-dusty-hill,Give It Up,,,pop rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5565650,sourced
+wd-c-Q60968739,concrete-and-steel-frank-beard,Concrete and Steel,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q60968739,sourced
+wd-c-Q5174152,cosmik-debris-frank-zappa,Cosmik Debris,,English,progressive rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5174152,sourced
+wd-c-Q11854910,can-t-stop-rockin-dusty-hill,Can’t Stop Rockin’,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11854910,sourced
+wd-c-Q2742548,sister-morphine-mick-jagger,Sister Morphine,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2742548,sourced
+wd-c-Q11855952,delirious-frank-beard,Delirious,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11855952,sourced
+wd-c-Q11855952,delirious-billy-gibbons,Delirious,,,pop rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11855952,sourced
+wd-c-Q4883131,bell-bottom-blues-eric-clapton,Bell Bottom Blues,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4883131,sourced
+wd-c-Q6945619,my-head-s-in-mississippi-dusty-hill,My Head's in Mississippi,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q6945619,sourced
+wd-c-Q11852745,arrested-for-driving-while-blind-dusty-hill,Arrested for Driving While Blind,,,Texas blues,modern_20c,1976,1976,,,,,wikidata,http://www.wikidata.org/entity/Q11852745,sourced
+wd-c-Q17007347,la-la-jimmy-page,La La,,no linguistic content,blues rock,modern_20c,1969,1969,,,,,wikidata,http://www.wikidata.org/entity/Q17007347,sourced
+wd-c-Q33135834,sister-morphine-keith-richards,Sister Morphine,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q33135834,sourced
+wd-c-Q10540127,jigsaw-puzzle-keith-richards,Jigsaw Puzzle,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q10540127,sourced
+wd-c-Q5177467,country-woman-maurice-gibb,Country Woman,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5177467,sourced
+wd-c-Q11852745,arrested-for-driving-while-blind-frank-beard,Arrested for Driving While Blind,,,blues rock,modern_20c,1976,1976,,,,,wikidata,http://www.wikidata.org/entity/Q11852745,sourced
+wd-c-Q3498334,tube-snake-boogie-billy-gibbons,Tube Snake Boogie,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3498334,sourced
+wd-c-Q11854910,can-t-stop-rockin-billy-gibbons,Can’t Stop Rockin’,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11854910,sourced
+wd-c-Q3514482,tales-of-brave-ulysses-eric-clapton,Tales of Brave Ulysses,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3514482,sourced
+wd-c-Q5565650,give-it-up-billy-gibbons,Give It Up,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5565650,sourced
+wd-c-Q5565650,give-it-up-frank-beard,Give It Up,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5565650,sourced
+wd-c-Q60968739,concrete-and-steel-dusty-hill,Concrete and Steel,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q60968739,sourced
+wd-c-Q3498387,tush-frank-beard,Tush,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3498387,sourced
+wd-c-Q3498334,tube-snake-boogie-frank-beard,Tube Snake Boogie,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3498334,sourced
+wd-c-Q7622561,stray-cat-blues-mick-jagger,Stray Cat Blues,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7622561,sourced
+wd-c-Q11855952,delirious-dusty-hill,Delirious,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11855952,sourced
+wd-c-Q723790,missa-solemnis-ludwig-van-beethoven,Missa Solemnis,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q723790,sourced
+wd-c-Q16848981,it-s-only-love-frank-beard,It's Only Love,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q16848981,sourced
+wd-c-Q60968739,concrete-and-steel-billy-gibbons,Concrete and Steel,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q60968739,sourced
+wd-c-Q2033442,petite-messe-solennelle-gioachino-rossini,Petite messe solennelle,,,mass,romantic,1863,1863,,,,,wikidata,http://www.wikidata.org/entity/Q2033442,sourced
+wd-c-Q7619148,stoned-mick-jagger,Stoned,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7619148,sourced
+wd-c-Q11852745,arrested-for-driving-while-blind-billy-gibbons,Arrested for Driving While Blind,,,Texas blues,modern_20c,1976,1976,,,,,wikidata,http://www.wikidata.org/entity/Q11852745,sourced
+wd-c-Q2812297,i-m-gonna-crawl-jimmy-page,I'm Gonna Crawl,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2812297,sourced
+wd-c-Q8017654,legs-billy-gibbons,Legs,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q8017654,sourced
+wd-c-Q3498387,tush-billy-gibbons,Tush,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3498387,sourced
+wd-c-Q1356210,messa-da-requiem-giuseppe-verdi,Messa da Requiem,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1356210,sourced
+wd-c-Q17007347,la-la-john-paul-jones,La La,,no linguistic content,blues rock,modern_20c,1969,1969,,,,,wikidata,http://www.wikidata.org/entity/Q17007347,sourced
+wd-c-Q11849523,36-22-36-billy-gibbons,36-22-36,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11849523,sourced
+wd-c-Q8017654,legs-frank-beard,Legs,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q8017654,sourced
+wd-c-Q16848981,it-s-only-love-billy-gibbons,It's Only Love,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q16848981,sourced
+wd-c-Q2630973,crosstown-traffic-jimi-hendrix,Crosstown Traffic,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2630973,sourced
+wd-c-Q6945619,my-head-s-in-mississippi-billy-gibbons,My Head's in Mississippi,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q6945619,sourced
+wd-c-Q10540127,jigsaw-puzzle-mick-jagger,Jigsaw Puzzle,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q10540127,sourced
+wd-c-Q11854910,can-t-stop-rockin-frank-beard,Can’t Stop Rockin’,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11854910,sourced
+wd-c-Q7013124,new-york-city-john-lennon,New York City,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7013124,sourced
+wd-c-Q3498387,tush-dusty-hill,Tush,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3498387,sourced
+wd-c-Q3498334,tube-snake-boogie-dusty-hill,Tube Snake Boogie,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3498334,sourced
+wd-c-Q3076776,for-your-life-jimmy-page,For Your Life,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3076776,sourced
+wd-c-Q3498223,master-of-sparks-billy-gibbons,Master of Sparks,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3498223,sourced
+wd-c-Q6945619,my-head-s-in-mississippi-frank-beard,My Head's in Mississippi,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q6945619,sourced
+wd-c-Q16848981,it-s-only-love-dusty-hill,It's Only Love,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q16848981,sourced
+wd-c-Q3454037,somebody-else-been-shakin-your-tree-billy-gibbons,(Somebody Else Been) Shakin' Your Tree,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3454037,sourced
+wd-c-Q2596700,the-wind-cries-mary-jimi-hendrix,The Wind Cries Mary,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2596700,sourced
+wd-c-Q139943259,tantum-ergo-in-g-major-johann-christian-bach,Tantum ergo in G major,,Latin,,classical,1759,1759,,,,,wikidata,http://www.wikidata.org/entity/Q139943259,sourced
+wd-c-Q139943245,dixit-dominus-johann-christian-bach,Dixit Dominus,,Latin,,classical,1758,1758,,,,,wikidata,http://www.wikidata.org/entity/Q139943245,sourced
+wd-c-Q23687300,matrai-kepek-zoltan-kodaly,Mátrai képek,,Hungarian,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q23687300,sourced
+wd-c-Q116246752,ave-stella-matutina-gaspar-van-weerbeke,Ave stella matutina,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116246752,sourced
+wd-c-Q115246391,te-deum-laudamus-jose-mauricio-nunes-garcia,Te deum laudamus,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246391,sourced
+wd-c-Q139943263,gloria-in-d-major-johann-christian-bach,Gloria in D major,,Latin,,classical,1758,1758,,,,,wikidata,http://www.wikidata.org/entity/Q139943263,sourced
+wd-c-Q139943247,beatus-vir-johann-christian-bach,Beatus vir,,Latin,,classical,1758,1758,,,,,wikidata,http://www.wikidata.org/entity/Q139943247,sourced
+wd-c-Q115246394,ulissea-jose-mauricio-nunes-garcia,Ulissea,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246394,sourced
+wd-c-Q139943264,gloria-in-g-major-johann-christian-bach,Gloria in G major,,Latin,,classical,1759,1759,,,,,wikidata,http://www.wikidata.org/entity/Q139943264,sourced
+wd-c-Q55635057,the-beauty-that-still-remains-marcus-paus,The Beauty That Still Remains,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q55635057,sourced
+wd-c-Q139943234,gioas-re-di-giuda-johann-christian-bach,"Gioas, rè di Giuda",,Italian,,classical,1770,1770,,,,,wikidata,http://www.wikidata.org/entity/Q139943234,sourced
+wd-c-Q139943242,dies-irae-johann-christian-bach,Dies irae,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943242,sourced
+wd-c-Q85854127,messe-des-morts-francois-joseph-gossec,Messe des Morts,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q85854127,sourced
+wd-c-Q139943265,credo-in-c-major-johann-christian-bach,Credo in C major,,Latin,,classical,1756,1756,,,,,wikidata,http://www.wikidata.org/entity/Q139943265,sourced
+wd-c-Q13156714,missa-brevis-no-1-mozart-wolfgang-amadeus-mozart,Missa brevis No. 1 (Mozart),,,,classical,1768,1768,,,,,wikidata,http://www.wikidata.org/entity/Q13156714,sourced
+wd-c-Q6878138,missa-brevis-leonard-bernstein,Missa Brevis,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q6878138,sourced
+wd-c-Q118213241,make-a-joyful-noise-andrew-lloyd-webber,Make a Joyful Noise,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q118213241,sourced
+wd-c-Q3859194,missa-brevis-no-8-wolfgang-amadeus-mozart,Missa Brevis No. 8,,,,classical,1776,1776,,,,,wikidata,http://www.wikidata.org/entity/Q3859194,sourced
+wd-c-Q140032841,expugna-impugnantes-me-johann-christian-bach,Expugna impugnantes me,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140032841,sourced
+wd-c-Q141569161,ode-to-the-north-east-wind-gustav-holst,Ode to the North East Wind,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q141569161,sourced
+wd-c-Q3316668,missa-brevis-arvo-part,Missa brevis,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3316668,sourced
+wd-c-Q115682104,messe-de-minuit-pour-noel-marc-antoine-charpentier,Messe de minuit pour Noël,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115682104,sourced
+wd-c-Q12645910,cace-moj-ivan-matetic-ronjgov,Ćaće moj,,Croatian,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q12645910,sourced
+wd-c-Q139943252,magnificat-a-8-johann-christian-bach,Magnificat a 8,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q139943252,sourced
+wd-c-Q140032843,scena-arrestatevi-johann-christian-bach,Scena 'Arrestatevi',,Italian,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140032843,sourced
+wd-c-Q139943248,laudate-pueri-in-e-major-johann-christian-bach,Laudate pueri in E major,,Latin,,classical,1758,1758,,,,,wikidata,http://www.wikidata.org/entity/Q139943248,sourced
+wd-c-Q138347391,wir-glauben-gott-im-hochsten-thron-paul-ernst-ruppel,Wir glauben Gott im höchsten Thron,,German,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q138347391,sourced
+wd-c-Q140032839,gloria-solenne-in-c-major-johann-christian-bach,Gloria Solenne in C major,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140032839,sourced
+wd-c-Q139943239,miserere-johann-christian-bach,Miserere,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943239,sourced
+wd-c-Q139943266,invitatorium-regem-cui-omnia-vivunt-johann-christian-bach,Invitatorium Regem cui omnia vivunt,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943266,sourced
+wd-c-Q139943254,magnificat-a-4-in-c-major-johann-christian-bach,Magnificat a 4 in C major,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q139943254,sourced
+wd-c-Q139943278,motet-a-2-johann-christian-bach,Motet a 2,,,,classical,1773,1773,,,,,wikidata,http://www.wikidata.org/entity/Q139943278,sourced
+wd-c-Q139943269,lectio-iii-manus-tuae-johann-christian-bach,Lectio III – Manus tuae,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943269,sourced
+wd-c-Q140032841,expugna-impugnantes-me-francesco-pasquale-ricci,Expugna impugnantes me,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140032841,sourced
+wd-c-Q141186807,die-erziehung-der-hirse-paul-dessau,Die Erziehung der Hirse,,German,cantata,modern_20c,1952,1952,,,,,wikidata,http://www.wikidata.org/entity/Q141186807,sourced
+wd-c-Q139943276,si-nocte-tenebrosa-for-pompili-johann-christian-bach,Si nocte tenebrosa (for Pompili),,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q139943276,sourced
+wd-c-Q139943270,pater-noster-a-8-johann-christian-bach,Pater noster a 8,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943270,sourced
+wd-c-Q31073242,ploughing-leos-janacek,Ploughing,,,,romantic,1873,1873,,,,,wikidata,http://www.wikidata.org/entity/Q31073242,sourced
+wd-c-Q140307346,o-be-joyful-in-the-lord-john-rutter,O be joyful in the Lord,,English,chant,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140307346,sourced
+wd-c-Q6878160,missa-brevis-no-4-wolfgang-amadeus-mozart,Missa brevis No. 4,,,,classical,1774,1774,,,,,wikidata,http://www.wikidata.org/entity/Q6878160,sourced
+wd-c-Q56278302,magnificat-and-nunc-dimittis-in-d-charles-wood,Magnificat and Nunc dimittis in D,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q56278302,sourced
+wd-c-Q139943267,lectio-i-parce-mihi-domine-johann-christian-bach,Lectio I – Parce mihi Domine,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943267,sourced
+wd-c-Q138347121,ich-glaube-an-den-vater-markus-pytlik,Ich glaube an den Vater,,German,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q138347121,sourced
+wd-c-Q109044881,messe-pour-les-couvents-francois-couperin,Messe pour les couvents,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q109044881,sourced
+wd-c-Q139943243,domine-ad-adjuvandum-in-d-major-johann-christian-bach,Domine ad adjuvandum in D major,,Latin,,classical,1758,1758,,,,,wikidata,http://www.wikidata.org/entity/Q139943243,sourced
+wd-c-Q142257501,my-lady-sleeps-ernest-edwin-mitchell,My Lady Sleeps,,English,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q142257501,sourced
+wd-c-Q111659606,missa-brevis-super-christ-lag-in-todes-banden-georg-philipp-telemann,Missa brevis super Christ lag in Todes Banden,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111659606,sourced
+wd-c-Q139943246,confitebor-johann-christian-bach,Confitebor,,Latin,,classical,1759,1759,,,,,wikidata,http://www.wikidata.org/entity/Q139943246,sourced
+wd-c-Q139943279,motet-a-3-johann-christian-bach,Motet a 3,,,,classical,1775,1775,,,,,wikidata,http://www.wikidata.org/entity/Q139943279,sourced
+wd-c-Q141681349,maia-lili-boulanger,Maïa,,French,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q141681349,sourced
+wd-c-Q2315826,yer-blues-paul-mccartney,Yer Blues,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2315826,sourced
+wd-c-Q140571344,o-salutaris-hostia-thomas-tallis,O salutaris hostia,,Latin,motet,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140571344,sourced
+wd-c-Q115246390,te-deum-em-re-jose-mauricio-nunes-garcia,Te Deum em ré,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246390,sourced
+wd-c-Q139943258,tantum-ergo-in-f-major-johann-christian-bach,Tantum ergo in F major,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943258,sourced
+wd-c-Q139943262,te-deum-a-4-johann-christian-bach,Te Deum a 4,,Latin,,classical,1762,1762,,,,,wikidata,http://www.wikidata.org/entity/Q139943262,sourced
+wd-c-Q139943260,te-deum-a-8-johann-christian-bach,Te Deum a 8,,Latin,,classical,1758,1758,,,,,wikidata,http://www.wikidata.org/entity/Q139943260,sourced
+wd-c-Q20529948,tuljak-miina-harma,Tuljak,,Estonian,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q20529948,sourced
+wd-c-Q141015852,dnegouchka-nadia-boulanger,Dnégouchka,,French,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q141015852,sourced
+wd-c-Q111384307,chanson-a-bouche-fermee-jehan-alain,Chanson à bouche fermée,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111384307,sourced
+wd-c-Q139943251,kyrie-in-d-major-johann-christian-bach,Kyrie in D major,,Latin,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q139943251,sourced
+wd-c-Q141681359,fredegonde-lili-boulanger,Frédégonde,,French,cantata,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q141681359,sourced
+wd-c-Q14853405,missa-brevis-johan-kvandal,Missa brevis,,,,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q14853405,sourced
+wd-c-Q141031082,ainu-no-upopo-osamu-shimizu,Ainu no Upopo,,Ainu,choral music,modern_20c,1961,1961,,,,,wikidata,http://www.wikidata.org/entity/Q141031082,sourced
+wd-c-Q139943240,introit-requiem-aeternam-and-kyrie-johann-christian-bach,Introit 'Requiem aeternam' and Kyrie,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943240,sourced
+wd-c-Q115246392,tota-pulchra-es-maria-jose-mauricio-nunes-garcia,Tota pulchra es Maria,,,classical music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q115246392,sourced
+wd-c-Q139943268,lectio-ii-taedet-animam-meam-johann-christian-bach,Lectio II – Taedet animam meam,,Latin,,classical,1757,1757,,,,,wikidata,http://www.wikidata.org/entity/Q139943268,sourced
+wd-c-Q139943244,domine-ad-adjuvandum-in-g-major-johann-christian-bach,Domine ad adjuvandum in G major,,Latin,,classical,1760,1760,,,,,wikidata,http://www.wikidata.org/entity/Q139943244,sourced
+wd-c-Q7619148,stoned-bill-wyman,Stoned,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7619148,sourced
+wd-c-Q2723127,can-i-sit-next-to-you-girl-angus-young,"Can I Sit Next to You, Girl",,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2723127,sourced
+wd-c-Q2911123,born-under-a-bad-sign-william-bell,Born Under a Bad Sign,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2911123,sourced
+wd-c-Q3561889,when-a-blind-man-cries-roger-glover,When a Blind Man Cries,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3561889,sourced
+wd-c-Q19961280,ex-s-oh-s-elle-king,Ex's & Oh's,,English,alternative rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q19961280,sourced
+wd-c-Q5021569,call-me-the-breeze-j-j-cale,Call Me the Breeze,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5021569,sourced
+wd-c-Q7619148,stoned-ian-stewart,Stoned,,English,instrumental rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7619148,sourced
+wd-c-Q2725356,cocaine-j-j-cale,Cocaine,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2725356,sourced
+wd-c-Q53849513,messe-solennelle-louis-vierne,Messe solennelle,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q53849513,sourced
+wd-c-Q2742548,sister-morphine-marianne-faithfull,Sister Morphine,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2742548,sourced
+wd-c-Q2723127,can-i-sit-next-to-you-girl-malcolm-young,"Can I Sit Next to You, Girl",,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2723127,sourced
+wd-c-Q140573817,one-vision-roger-taylor,One Vision,,,Southern rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140573817,sourced
+wd-c-Q21127066,on-the-beach-neil-young,On the Beach,,English,jazz rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q21127066,sourced
+wd-c-Q7697554,tell-the-truth-bobby-whitlock,Tell the Truth,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7697554,sourced
+wd-c-Q126392153,domine-quis-habitabit-jacobus-de-reux,Domine quis habitabit,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q126392153,sourced
+wd-c-Q3561889,when-a-blind-man-cries-ritchie-blackmore,When a Blind Man Cries,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3561889,sourced
+wd-c-Q24942770,quien-se-ha-tomado-todo-el-vino-luis-mario-altamirano,Quién se ha tomado todo el vino,,Spanish,blues rock,modern_20c,1980,1980,,,,,wikidata,http://www.wikidata.org/entity/Q24942770,sourced
+wd-c-Q7566474,south-california-purples-robert-lamm,South California Purples,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7566474,sourced
+wd-c-Q7242318,pretzel-logic-donald-fagen,Pretzel Logic,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7242318,sourced
+wd-c-Q7619148,stoned-charlie-watts,Stoned,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7619148,sourced
+wd-c-Q126392153,domine-quis-habitabit-jean-courtois,Domine quis habitabit,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q126392153,sourced
+wd-c-Q5577868,going-up-the-country-alan-wilson,Going Up the Country,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q5577868,sourced
+wd-c-Q16952732,missa-solemnis-anton-bruckner,Missa solemnis,,Latin,mass,romantic,1854,1854,,,,,wikidata,http://www.wikidata.org/entity/Q16952732,sourced
+wd-c-Q2720996,rock-and-roll-ain-t-noise-pollution-angus-young,Rock and Roll Ain't Noise Pollution,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2720996,sourced
+wd-c-Q2911123,born-under-a-bad-sign-booker-t-jones,Born Under a Bad Sign,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2911123,sourced
+wd-c-Q4883131,bell-bottom-blues-bobby-whitlock,Bell Bottom Blues,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4883131,sourced
+wd-c-Q27149626,andrey-makarevich,Ты или я,,Russian,Russian rock,modern_20c,1973,1973,,,,,wikidata,http://www.wikidata.org/entity/Q27149626,sourced
+wd-c-Q4196720,lazy-jon-lord,Lazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4196720,sourced
+wd-c-Q2631359,when-you-re-in-david-gilmour,When You're In,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2631359,sourced
+wd-c-Q4355197,it-takes-a-lot-to-laugh-it-takes-a-train-to-cry-bob-dylan,"It Takes a Lot to Laugh, It Takes a Train to Cry",,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4355197,sourced
+wd-c-Q4049710,soldier-of-fortune-ritchie-blackmore,Soldier of Fortune,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4049710,sourced
+wd-c-Q3445933,dirt-road-blues-bob-dylan,Dirt Road Blues,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3445933,sourced
+wd-c-Q124315699,benedictus-dominus-deus-israel-orazio-vecchi,Benedictus Dominus Deus Israel,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q124315699,sourced
+wd-c-Q2623149,more-blues-david-gilmour,More Blues,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2623149,sourced
+wd-c-Q20858176,oh-daddy-christine-mcvie,Oh Daddy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q20858176,sourced
+wd-c-Q3561889,when-a-blind-man-cries-jon-lord,When a Blind Man Cries,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3561889,sourced
+wd-c-Q24942770,quien-se-ha-tomado-todo-el-vino-la-mona-jimenez,Quién se ha tomado todo el vino,,Spanish,cuarteto,modern_20c,1980,1980,,,,,wikidata,http://www.wikidata.org/entity/Q24942770,sourced
+wd-c-Q1938913,missa-bruxellensis-heinrich-biber,Missa Bruxellensis,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1938913,sourced
+wd-c-Q7617050,still-got-the-blues-gary-moore,Still Got the Blues,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7617050,sourced
+wd-c-Q4932336,bob-dylan-s-115th-dream-bob-dylan,Bob Dylan's 115th Dream,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4932336,sourced
+wd-c-Q24942770,quien-se-ha-tomado-todo-el-vino-jorge-alfredo-cueto,Quién se ha tomado todo el vino,,Spanish,cuarteto,modern_20c,1980,1980,,,,,wikidata,http://www.wikidata.org/entity/Q24942770,sourced
+wd-c-Q140573817,one-vision-john-deacon,One Vision,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140573817,sourced
+wd-c-Q3122047,just-like-tom-thumb-s-blues-bob-dylan,Just Like Tom Thumb's Blues,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3122047,sourced
+wd-c-Q9079578,standing-in-the-doorway-bob-dylan,Standing in the Doorway,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q9079578,sourced
+wd-c-Q140573817,one-vision-freddie-mercury,One Vision,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140573817,sourced
+wd-c-Q3504132,love-minus-zero-no-limit-bob-dylan,Love Minus Zero/No Limit,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3504132,sourced
+wd-c-Q27688619,million-miles-bob-dylan,Million Miles,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q27688619,sourced
+wd-c-Q4196720,lazy-ian-paice,Lazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4196720,sourced
+wd-c-Q9087654,til-i-fell-in-love-with-you-bob-dylan,Til I Fell in Love with You,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q9087654,sourced
+wd-c-Q21012203,this-note-s-for-you-neil-young,This Note's For You,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q21012203,sourced
+wd-c-Q7242318,pretzel-logic-walter-becker,Pretzel Logic,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7242318,sourced
+wd-c-Q3445949,tryin-to-get-to-heaven-bob-dylan,Tryin' to Get to Heaven,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3445949,sourced
+wd-c-Q7619148,stoned-brian-jones,Stoned,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7619148,sourced
+wd-c-Q17036483,something-better-barry-mann,Something Better,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q17036483,sourced
+wd-c-Q21009630,ten-men-workin-neil-young,Ten Men Workin',,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q21009630,sourced
+wd-c-Q3988893,the-pusher-hoyt-axton,The Pusher,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3988893,sourced
+wd-c-Q4196720,lazy-ian-gillan,Lazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4196720,sourced
+wd-c-Q47462695,haunted-by-design-myles-kennedy,Haunted by Design,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q47462695,sourced
+wd-c-Q3504156,she-belongs-to-me-bob-dylan,She Belongs to Me,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3504156,sourced
+wd-c-Q2725231,ballad-of-a-thin-man-bob-dylan,Ballad of a Thin Man,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2725231,sourced
+wd-c-Q3561889,when-a-blind-man-cries-ian-paice,When a Blind Man Cries,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3561889,sourced
+wd-c-Q4196720,lazy-roger-glover,Lazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4196720,sourced
+wd-c-Q3293023,on-the-road-again-alan-wilson,On the Road Again,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3293023,sourced
+wd-c-Q7993733,whipping-post-gregg-allman,Whipping Post,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q7993733,sourced
+wd-c-Q29940017,missa-aulica-frantisek-brixi,Missa aulica,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q29940017,sourced
+wd-c-Q3561889,when-a-blind-man-cries-ian-gillan,When a Blind Man Cries,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3561889,sourced
+wd-c-Q4196720,lazy-ritchie-blackmore,Lazy,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4196720,sourced
+wd-c-Q4081671,belaya-polosa-mike-naumenko,Belaya Polosa,,Russian,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q4081671,sourced
+wd-c-Q25067045,riviere-ouvre-ton-lit-mick-jones,Rivière... ouvre ton lit,,French,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q25067045,sourced
+wd-c-Q25218072,nachtlied-max-reger,Nachtlied,,German,religious music,modern_20c,1916,1916,,,,,wikidata,http://www.wikidata.org/entity/Q25218072,sourced
+wd-c-Q3972979,stelutis-alpinis-arturo-zardini,Stelutis alpinis,,Friulian,Alpine folk music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3972979,sourced
+wd-c-Q106275111,sinite-parvulos-ad-me-unknown-composer-author,Sinite parvulos ad me,,Latin,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q106275111,sourced
+wd-c-Q1408479,festgesang-an-die-kunstler-felix-mendelssohn,Festgesang an die Künstler,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1408479,sourced
+wd-c-Q100267829,gold-rush-ike-moriz,Gold Rush,,English,pop rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q100267829,sourced
+wd-c-Q1472082,spring-sergei-rachmaninoff,Spring,,,choral music,romantic,1902,1902,,,,,wikidata,http://www.wikidata.org/entity/Q1472082,sourced
+wd-c-Q3967650,stabat-mater-giuseppe-verdi,Stabat Mater,,Latin,Romantic music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3967650,sourced
+wd-c-Q27920798,acht-geistliche-gesange-max-reger,Acht geistliche Gesänge,,,religious music,romantic,1914,1914,,,,,wikidata,http://www.wikidata.org/entity/Q27920798,sourced
+wd-c-Q1519867,gesange-fur-die-kreuzkapelle-zu-mauersberg-rudolf-mauersberger,Gesänge für die Kreuzkapelle zu Mauersberg,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1519867,sourced
+wd-c-Q30608102,standchen-d-920-franz-schubert,"Ständchen, D 920",,German,choral music,romantic,1827,1827,,,,,wikidata,http://www.wikidata.org/entity/Q30608102,sourced
+wd-c-Q21235275,missa-papae-francisci-ennio-morricone,Missa Papae Francisci,,,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q21235275,sourced
+wd-c-Q101042002,rorate-coeli-thea-musgrave,Rorate Coeli,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q101042002,sourced
+wd-c-Q17296637,psalmen-davids-heinrich-schutz,Psalmen Davids,,German,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q17296637,sourced
+wd-c-Q70430901,missa-diatonica-hendrik-andriessen,Missa diatonica,,,Christian hymn,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q70430901,sourced
+wd-c-Q2396661,vega-hanne-rvad,Vega,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2396661,sourced
+wd-c-Q62024018,jauchzet-dem-herrn-alle-welt-felix-mendelssohn,"Jauchzet dem Herrn, alle Welt",,,choral music,romantic,1844,1844,,,,,wikidata,http://www.wikidata.org/entity/Q62024018,sourced
+wd-c-Q1087478,christvesper-der-kruzianer-rudolf-mauersberger,Christvesper der Kruzianer,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1087478,sourced
+wd-c-Q28053422,hymne-an-die-nacht-ludwig-van-beethoven,Hymne an die Nacht,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q28053422,sourced
+wd-c-Q2496846,unser-lieben-frauen-traum-max-reger,Unser lieben Frauen Traum,,German,religious music,romantic,1914,1914,,,,,wikidata,http://www.wikidata.org/entity/Q2496846,sourced
+wd-c-Q1990012,threna-hanne-rvad,Threna,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1990012,sourced
+wd-c-Q27921286,morgengesang-max-reger,Morgengesang,,German,religious music,romantic,1914,1914,,,,,wikidata,http://www.wikidata.org/entity/Q27921286,sourced
+wd-c-Q969684,all-night-vigil-sergei-rachmaninoff,All-Night Vigil,,Russian,liturgical music,modern_20c,1915,1915,,,,,wikidata,http://www.wikidata.org/entity/Q969684,sourced
+wd-c-Q28455031,in-the-beginning-aaron-copland,In the Beginning,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q28455031,sourced
+wd-c-Q245597,zyklus-dresden-rudolf-mauersberger,Zyklus Dresden,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q245597,sourced
+wd-c-Q1257337,dresdner-te-deum-rudolf-mauersberger,Dresdner Te Deum,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1257337,sourced
+wd-c-Q1076336,choralpassion-hugo-distler,Choralpassion,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1076336,sourced
+wd-c-Q27955234,lasset-uns-nun-gehen-gen-bethlehem-johann-sebastian-bach,Lasset uns nun gehen gen Bethlehem,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q27955234,sourced
+wd-c-Q3269734,lys-de-madrigaux-mauricio-ohana,Lys de madrigaux,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q3269734,sourced
+wd-c-Q11614956,hana-rentaro-taki,Hana,,Japanese,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q11614956,sourced
+wd-c-Q57777324,benedicite-andrew-carter,Benedicite,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q57777324,sourced
+wd-c-Q31837673,hallelujah-chorus-george-frideric-handel,Hallelujah Chorus,,English,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q31837673,sourced
+wd-c-Q27942877,jauchzet-frohlocket-auf-preiset-die-tage-johann-sebastian-bach,"Jauchzet, frohlocket, auf, preiset die Tage",,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q27942877,sourced
+wd-c-Q15857419,friday-afternoons-benjamin-britten,Friday Afternoons,,English,choral music,modern_20c,1935,1935,,,,,wikidata,http://www.wikidata.org/entity/Q15857419,sourced
+wd-c-Q60988378,suite-atomic-bomb-scenes-hikaru-hayashi,"suite ""Atomic Bomb Scenes""",,Japanese,choral music,modern_20c,1958,1958,,,,,wikidata,http://www.wikidata.org/entity/Q60988378,sourced
+wd-c-Q15427496,four-small-prayers-of-st-francis-of-assisi-francis-poulenc,Four small prayers of St. Françis of Assisi,,French,choral music,modern_20c,1948,1948,,,,,wikidata,http://www.wikidata.org/entity/Q15427496,sourced
+wd-c-Q1219482,die-sieben-worte-jesu-christi-am-kreuz-heinrich-schutz,Die sieben Worte Jesu Christi am Kreuz,,German,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1219482,sourced
+wd-c-Q1498352,geh-aus-mein-herz-und-suche-freud-rudolf-mauersberger,"Geh aus, mein Herz, und suche Freud",,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q1498352,sourced
+wd-c-Q2936612,cantiones-sacrae-heinrich-schutz,Cantiones sacrae,,Latin,religious music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q2936612,sourced
+wd-c-Q759602,auferstehungshistorie-heinrich-schutz,Auferstehungshistorie,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q759602,sourced
+wd-c-Q27955205,herrscher-des-himmels-erhore-das-lallen-johann-sebastian-bach,"Herrscher des Himmels, erhöre das Lallen",,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q27955205,sourced
+wd-c-Q85845852,early-one-morning-little-richard,Early One Morning,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q85845852,sourced
+wd-c-Q120134490,in-the-shrubbery-tony-bremner,In the Shrubbery,,English,chamber music,modern_20c,1989,1989,,,,,wikidata,http://www.wikidata.org/entity/Q120134490,sourced
+wd-c-Q101044314,missa-brevis-thea-musgrave,Missa Brevis,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q101044314,sourced
+wd-c-Q117662145,recht-in-de-ogen-nico-arzbach,Recht in de ogen,,Dutch,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117662145,sourced
+wd-c-Q116867251,soir-sur-la-plaine-lili-boulanger,Soir sur la plaine,,French,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q116867251,sourced
+wd-c-Q112976684,walking-in-different-circles-ronnie-james-dio,Walking In Different Circles,,,garage rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q112976684,sourced
+wd-c-Q110386810,the-star-river-tavern-jin-chengzhi,The Star River Tavern,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q110386810,sourced
+wd-c-Q140570211,midnight-rider-robert-kim-payne,Midnight Rider,,,Southern rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140570211,sourced
+wd-c-Q114872217,missa-e-credo-a-5-vozes-antonio-dos-santos-cunha,Missa e credo a 5 vozes,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114872217,sourced
+wd-c-Q112976683,hey-look-me-over-ronnie-james-dio,Hey Look Me Over,,,psychedelic rock,modern_20c,1967,1967,,,,,wikidata,http://www.wikidata.org/entity/Q112976683,sourced
+wd-c-Q135653948,mijn-herte-altijt-heeft-verlanghen-mathieu-gascongne,Mijn herte altijt heeft verlanghen,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q135653948,sourced
+wd-c-Q114126528,paria-arnold-mendelssohn,Paria,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114126528,sourced
+wd-c-Q117564980,hino-a-nossa-senhora-antonio-carlos-dos-reis-rayol,Hino à Nossa Senhora,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117564980,sourced
+wd-c-Q116942778,meeresstille-und-gluckliche-fahrt-heinrich-poos,Meeresstille und glückliche Fahrt,,German,choral music,modern_20c,1977,1977,,,,,wikidata,http://www.wikidata.org/entity/Q116942778,sourced
+wd-c-Q108555602,weihnachts-kantilene-fidelio-f-finke,Weihnachts-Kantilene,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108555602,sourced
+wd-c-Q108180508,max-und-moritz-heinrich-herlyn,Max und Moritz,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108180508,sourced
+wd-c-Q140570211,midnight-rider-gregg-allman,Midnight Rider,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q140570211,sourced
+wd-c-Q108751701,der-kehraus-bernhard-weber,Der Kehraus,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108751701,sourced
+wd-c-Q59489527,ceska-mse-vanocni-jakub-jan-ryba,Česká mše vánoční,,Czech,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q59489527,sourced
+wd-c-Q117031723,pastorale-christopher-marshall,Pastorale,,,choral music,contemporary_21c,2010,2010,,,,,wikidata,http://www.wikidata.org/entity/Q117031723,sourced
+wd-c-Q114136095,fruhzeitiger-fruhling-erzsebet-szonyi,Frühzeitiger Frühling,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114136095,sourced
+wd-c-Q117716252,messe-cum-jubilo-maurice-durufle,Messe Cum Jubilo,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117716252,sourced
+wd-c-Q116942496,meeresstille-und-gluckliche-fahrt-hans-erich-apostel,Meeresstille und Glückliche Fahrt,,German,choral music,modern_20c,1928,1928,,,,,wikidata,http://www.wikidata.org/entity/Q116942496,sourced
+wd-c-Q114135780,lieder-op-25-fruhzeitiger-fruhling-moritz-hauptmann,"Lieder, op. 25. Frühzeitiger Frühling",,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114135780,sourced
+wd-c-Q108183113,chorzyklen-unter-uns-johannes-driessler,Chorzyklen. Unter uns,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108183113,sourced
+wd-c-Q109367210,shusho-maki-ueda,Shushō,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q109367210,sourced
+wd-c-Q108847044,mondnacht-es-war-als-hatt-der-himmel-carl-hess,Mondnacht. Es war als hätt’ der Himmel,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108847044,sourced
+wd-c-Q108865876,wunschelrute-peter-suitner,Wünschelrute,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108865876,sourced
+wd-c-Q108555638,weihnachts-kantilene-johann-friedrich-reichardt,Weihnachts-Kantilene,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108555638,sourced
+wd-c-Q57173070,you-do-something-to-me-paul-weller,You Do Something to Me,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q57173070,sourced
+wd-c-Q111663466,i-should-have-known-it-mike-campbell,I Should Have Known It,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111663466,sourced
+wd-c-Q142087931,lost-letters-daniel-soldevilla,Lost Letters,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q142087931,sourced
+wd-c-Q108180795,max-und-moritz-kurt-grahl,Max und Moritz,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108180795,sourced
+wd-c-Q117564996,salutaris-antonio-carlos-dos-reis-rayol,Salutaris,,,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q117564996,sourced
+wd-c-Q116193887,canticum-fratris-solis-charles-martin-loeffler,Canticum fratris solis,,,choral music,modern_20c,1925,1925,,,,,wikidata,http://www.wikidata.org/entity/Q116193887,sourced
+wd-c-Q108171749,max-und-moritz-heinrich-sutermeister,Max und Moritz,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108171749,sourced
+wd-c-Q113077908,mahomets-gesang-lothar-kempter,Mahomets Gesang,,German,choral music,romantic,1895,1895,,,,,wikidata,http://www.wikidata.org/entity/Q113077908,sourced
+wd-c-Q123649184,havana-moon-chuck-berry,Havana Moon,,English,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q123649184,sourced
+wd-c-Q108744761,abschied-vom-wald-felix-mendelssohn,Abschied vom Wald,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108744761,sourced
+wd-c-Q113078073,mahomets-gesang-op-24-robert-kahn,"Mahomets Gesang, op. 24",,German,choral music,romantic,1896,1896,,,,,wikidata,http://www.wikidata.org/entity/Q113078073,sourced
+wd-c-Q108152094,es-sitzt-ein-vogel-auf-dem-leim-kurt-thomas,Es sitzt ein Vogel auf dem Leim,,German,song,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108152094,sourced
+wd-c-Q108865983,schlaft-ein-lied-in-allen-dingen-jurgen-golle,Schläft ein Lied in allen Dingen…,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108865983,sourced
+wd-c-Q106977168,des-sangers-nachtlied-herbert-paulmichl,Des Sängers Nachtlied,,,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q106977168,sourced
+wd-c-Q111663466,i-should-have-known-it-tom-petty,I Should Have Known It,,,blues rock,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q111663466,sourced
+wd-c-Q104764795,missa-mi-mi-johannes-ockeghem,Missa Mi-mi,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q104764795,sourced
+wd-c-Q108751614,o-taler-weit-felix-mendelssohn,O Täler weit,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108751614,sourced
+wd-c-Q115793229,die-wandelnde-glocke-ernst-pepping,Die wandelnde Glocke,,German,choral music,modern_20c,1952,1952,,,,,wikidata,http://www.wikidata.org/entity/Q115793229,sourced
+wd-c-Q138843789,mass-in-a-minor-vincenzo-bellini,Mass in A minor,,Latin,mass,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q138843789,sourced
+wd-c-Q108866958,deutsches-requiem-komm-trost-der-welt-christian-bahrens,"Deutsches Requiem. Komm, Trost der Welt",,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108866958,sourced
+wd-c-Q108180355,max-und-moritz-detlef-schoener,Max und Moritz,,German,vocal music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108180355,sourced
+wd-c-Q114267814,zum-sehen-geboren-kurt-lissmann,Zum Sehen geboren,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q114267814,sourced
+wd-c-Q108751614,o-taler-weit-oliver-gies,O Täler weit,,German,choral music,unknown,,,,,,,wikidata,http://www.wikidata.org/entity/Q108751614,sourced

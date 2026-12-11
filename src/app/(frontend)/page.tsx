@@ -9,12 +9,12 @@ import type { Composition, User } from '@/payload-types'
 export const dynamic = 'force-dynamic'
 
 const QUICK_FILTERS = [
-  { label: 'SATB A Cappella', href: '/catalog?voicing=satb&accompaniment=a_cappella' },
-  { label: 'Treble (SSA / SSAA)', href: '/catalog?voicing=ssa' },
-  { label: 'Tenor-Bass (TTBB)', href: '/catalog?voicing=ttbb' },
-  { label: 'Double Choir', href: '/catalog?voicing=double_choir' },
-  { label: 'Easy / Developing (1–2)', href: '/catalog?difficulty=2' },
-  { label: 'Renaissance Motets', href: '/catalog?period=renaissance' },
+  { label: 'Sacred', href: '/catalog?genre=sacred' },
+  { label: 'Secular', href: '/catalog?genre=secular' },
+  { label: 'Motets', href: '/catalog?genre=motet' },
+  { label: 'Spirituals', href: '/catalog?genre=spiritual' },
+  { label: 'Renaissance', href: '/catalog?period=renaissance' },
+  { label: 'Contemporary (21st C.)', href: '/catalog?period=contemporary_21c' },
 ]
 
 export default async function HomePage() {
@@ -41,7 +41,7 @@ export default async function HomePage() {
 
   return (
     <main>
-      <section className="border-b border-stone-200 bg-gradient-to-b from-amber-50/70 to-[#faf8f5]">
+      <section className="border-b border-stone-200">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-18">
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-900/20 bg-amber-900/10 px-3 py-1 text-xs font-semibold text-amber-950">
