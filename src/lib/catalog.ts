@@ -1,18 +1,21 @@
-import type { Where } from 'payload'
-import { DURATION_BUCKETS } from './constants'
+import type { Sort, Where } from 'payload'
+import type { Composition, Person } from '@/payload-types'
+import { DURATION_BUCKETS, PERIOD_OPTIONS } from './constants'
+import type { CatalogFilters } from './catalog-url'
 import { getPayloadClient } from './payload'
 
-export interface CatalogFilters {
-  q?: string
-  voicing?: string
-  accompaniment?: string
-  language?: string
-  genre?: string
-  period?: string
-  difficulty?: string
-  duration?: string
-  sort?: string
-  page?: number
+export type { CatalogFilters }
+
+function primaryComposerKey(work: Composition): string {
+  const credits = work.credits ?? []
+  const composerCredit =
+    credits.find((c) => c.role === 'composer' && c.person && typeof c.person === 'object') ??
+    credits.find((c) => c.person && typeof c.person === 'object')
+  if (!composerCredit || typeof composerCredit.person !== 'object' || !composerCredit.person) {
+    return '\uffff'
+  }
+  const person = composerCredit.person as Person
+  return (person.sortName || person.name || '\uffff').toLowerCase()
 }
 
 export async function queryCatalog(filters: CatalogFilters) {
@@ -101,23 +104,79 @@ export async function queryCatalog(filters: CatalogFilters) {
     }
   }
 
-  const sortMap: Record<string, string> = {
-    rating: '-ratingAverage',
-    reviews: '-ratingCount',
-    title: 'title',
-    recent: '-createdAt',
-  }
-  const sort = sortMap[filters.sort ?? ''] ?? '-ratingAverage'
+  const limit = filters.perPage === 50 ? 50 : 25
   const page = Math.max(1, filters.page ?? 1)
-
   const where: Where = conditions.length > 0 ? { and: conditions } : {}
+
+  if (
+    filters.sort === 'composer' ||
+    filters.sort === '-composer' ||
+    filters.sort === 'period' ||
+    filters.sort === '-period'
+  ) {
+    const allRes = await payload.find({
+      collection: 'compositions',
+      where,
+      limit: 2000,
+      depth: 1,
+    })
+
+    const periodOrder = new Map<string, number>(
+      PERIOD_OPTIONS.map((p, idx) => [p.value, idx]),
+    )
+
+    const sorted = [...allRes.docs].sort((a, b) => {
+      if (filters.sort === 'period' || filters.sort === '-period') {
+        const dir = filters.sort === '-period' ? -1 : 1
+        const pa = periodOrder.get(a.period ?? 'unknown') ?? 99
+        const pb = periodOrder.get(b.period ?? 'unknown') ?? 99
+        if (pa !== pb) return (pa - pb) * dir
+        return a.title.localeCompare(b.title)
+      }
+
+      const dir = filters.sort === '-composer' ? -1 : 1
+      const ca = primaryComposerKey(a)
+      const cb = primaryComposerKey(b)
+      if (ca !== cb) return ca.localeCompare(cb) * dir
+      return a.title.localeCompare(b.title)
+    })
+    const totalDocs = sorted.length
+    const totalPages = Math.max(1, Math.ceil(totalDocs / limit))
+    const safePage = Math.min(page, totalPages)
+    const start = (safePage - 1) * limit
+    const docs = sorted.slice(start, start + limit)
+
+    return {
+      docs,
+      totalDocs,
+      limit,
+      totalPages,
+      page: safePage,
+      pagingCounter: totalDocs === 0 ? 0 : start + 1,
+      hasPrevPage: safePage > 1,
+      hasNextPage: safePage < totalPages,
+      prevPage: safePage > 1 ? safePage - 1 : null,
+      nextPage: safePage < totalPages ? safePage + 1 : null,
+    }
+  }
+
+  const sortMap: Record<string, Sort> = {
+    rating: ['-ratingAverage', '-ratingCount', 'title'],
+    reviews: ['-ratingCount', '-reviewCount', 'title'],
+    title: ['title', 'id'],
+    '-title': ['-title', 'id'],
+    duration: ['durationSeconds', 'title'],
+    '-duration': ['-durationSeconds', 'title'],
+    recent: ['-createdAt', 'title'],
+  }
+  const sort = sortMap[filters.sort ?? ''] ?? ['-ratingAverage', '-ratingCount', 'title']
 
   return payload.find({
     collection: 'compositions',
     where,
     sort,
     page,
-    limit: 20,
+    limit,
     depth: 1,
   })
 }
