@@ -131,22 +131,22 @@ export default async function WorkDetailPage({
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-      <nav className="mb-4 text-xs text-stone-500">
+      <nav className="mb-4 text-xs text-slate-500">
         <Link href="/catalog" className="hover:text-amber-900 hover:underline">
           Catalog
         </Link>
         <span className="mx-2">/</span>
-        <span className="text-stone-800">{work.title}</span>
+        <span className="text-slate-800">{work.title}</span>
       </nav>
 
-      <header className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
+      <header className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="max-w-2xl">
-            <h1 className="text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
+            <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
               {work.title}
             </h1>
             {altTitles.length > 0 && (
-              <p className="mt-1 text-sm text-stone-500">
+              <p className="mt-1 text-sm text-slate-500">
                 Also known as: {altTitles.join(' · ')}
               </p>
             )}
@@ -161,7 +161,7 @@ export default async function WorkDetailPage({
                   if (!person) return null
                   return (
                     <div key={`${person.id}-${credit.role}-${idx}`} className="flex items-center gap-1.5">
-                      <dt className="text-xs font-medium uppercase tracking-wide text-stone-400">
+                      <dt className="text-xs font-medium uppercase tracking-wide text-slate-400">
                         {labelFor(COMPOSITION_CREDIT_ROLES, credit.role)}:
                       </dt>
                       <dd>
@@ -172,7 +172,7 @@ export default async function WorkDetailPage({
                           {person.name}
                         </Link>
                         {credit.attributionNote && (
-                          <span className="ml-1 text-xs text-stone-500">
+                          <span className="ml-1 text-xs text-slate-500">
                             ({credit.attributionNote})
                           </span>
                         )}
@@ -184,63 +184,63 @@ export default async function WorkDetailPage({
             )}
           </div>
 
-          <div className="rounded-xl border border-stone-200 bg-stone-50 px-4 py-3 text-right">
+          <div className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-right">
             <RatingHearts rating={work.ratingAverage} count={work.ratingCount} size="md" />
-            <p className="mt-1 text-xs text-stone-500">
+            <p className="mt-1 text-xs text-slate-500">
               {work.reviewCount ?? 0} written {(work.reviewCount ?? 0) === 1 ? 'review' : 'reviews'}
             </p>
           </div>
         </div>
 
         {work.summary && (
-          <p className="mt-5 text-sm leading-relaxed text-stone-700 sm:text-base">{work.summary}</p>
+          <p className="mt-5 text-sm leading-relaxed text-slate-700 sm:text-base">{work.summary}</p>
         )}
 
-        <dl className="mt-6 grid grid-cols-2 gap-4 border-t border-stone-100 pt-5 text-sm sm:grid-cols-4">
+        <dl className="mt-6 grid grid-cols-2 gap-4 border-t border-slate-100 pt-5 text-sm sm:grid-cols-4">
           <div>
-            <dt className="text-xs font-medium text-stone-400">Period / Year</dt>
-            <dd className="mt-0.5 font-medium text-stone-800">
+            <dt className="text-xs font-medium text-slate-400">Period / Year</dt>
+            <dd className="mt-0.5 font-medium text-slate-800">
               {labelFor(PERIOD_OPTIONS, work.period)}
               {work.compositionYearDisplay ? ` (${work.compositionYearDisplay})` : ''}
             </dd>
           </div>
           <div>
-            <dt className="text-xs font-medium text-stone-400">Language</dt>
-            <dd className="mt-0.5 font-medium text-stone-800">
+            <dt className="text-xs font-medium text-slate-400">Language</dt>
+            <dd className="mt-0.5 font-medium text-slate-800">
               {languages.length > 0 ? languages.map((l) => l.name).join(', ') : '—'}
             </dd>
           </div>
           <div>
-            <dt className="text-xs font-medium text-stone-400">Genre</dt>
-            <dd className="mt-0.5 font-medium text-stone-800">
+            <dt className="text-xs font-medium text-slate-400">Genre</dt>
+            <dd className="mt-0.5 font-medium text-slate-800">
               {genres.length > 0 ? genres.map((g) => g.name).join(', ') : '—'}
             </dd>
           </div>
           <div>
-            <dt className="text-xs font-medium text-stone-400">Typical Duration</dt>
-            <dd className="mt-0.5 font-medium text-stone-800">
+            <dt className="text-xs font-medium text-slate-400">Typical Duration</dt>
+            <dd className="mt-0.5 font-medium text-slate-800">
               {formatDuration(work.durationSeconds)}
             </dd>
           </div>
         </dl>
 
         {(work.textIncipit || work.textSource || work.provenance?.sourceUrl) && (
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-stone-100 pt-4 text-xs text-stone-500">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 text-xs text-slate-500">
             <div className="space-y-1">
               {work.textIncipit && (
                 <p>
-                  <span className="font-semibold text-stone-600">Incipit:</span> “{work.textIncipit}”
+                  <span className="font-semibold text-slate-600">Incipit:</span> “{work.textIncipit}”
                 </p>
               )}
               {work.textSource && (
                 <p>
-                  <span className="font-semibold text-stone-600">Text source:</span> {work.textSource}
+                  <span className="font-semibold text-slate-600">Text source:</span> {work.textSource}
                 </p>
               )}
             </div>
             <div className="flex items-center gap-3">
               {work.provenance?.confidenceStatus && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-stone-100 px-2.5 py-0.5 font-medium text-stone-700">
+                <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-0.5 font-medium text-slate-700">
                   <ShieldCheck className="h-3.5 w-3.5 text-emerald-700" />
                   {labelFor(CONFIDENCE_OPTIONS, work.provenance.confidenceStatus)}
                 </span>
@@ -274,17 +274,17 @@ export default async function WorkDetailPage({
       <section className="mt-10">
         <div className="flex items-baseline justify-between gap-4">
           <div>
-            <h2 className="text-xl font-bold text-stone-900">
+            <h2 className="text-xl font-bold text-slate-900">
               Arrangements &amp; Editions ({arrangements.length})
             </h2>
-            <p className="text-sm text-stone-600">
+            <p className="text-sm text-slate-600">
               Voicings, instrumentation, difficulty levels, and legitimate score links.
             </p>
           </div>
         </div>
 
         {arrangements.length === 0 ? (
-          <p className="mt-4 rounded-xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
+          <p className="mt-4 rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-600">
             No arrangements or editions have been cataloged for this work yet.
           </p>
         ) : (
@@ -296,7 +296,7 @@ export default async function WorkDetailPage({
               return (
                 <div
                   key={arr.id}
-                  className="rounded-xl border border-stone-200 bg-white p-5"
+                  className="rounded-xl border border-slate-200 bg-white p-5"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
@@ -304,12 +304,12 @@ export default async function WorkDetailPage({
                         <span className="rounded-md bg-amber-900 px-2 py-0.5 text-xs font-bold text-white">
                           {labelFor(VOICING_OPTIONS, arr.voicingCategory)}
                         </span>
-                        <h3 className="text-base font-semibold text-stone-900">
+                        <h3 className="text-base font-semibold text-slate-900">
                           {arr.editionTitle || labelFor(VOICING_OPTIONS, arr.voicingCategory)}
                         </h3>
                       </div>
 
-                      <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-stone-600">
+                      <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-600">
                         {arr.vocalForces && <span>Forces: {arr.vocalForces}</span>}
                         <span>
                           Accompaniment: {labelFor(ACCOMPANIMENT_OPTIONS, arr.accompaniment)}
@@ -324,7 +324,7 @@ export default async function WorkDetailPage({
                       </div>
 
                       {arrCredits.length > 0 && (
-                        <div className="mt-1.5 flex flex-wrap gap-3 text-xs text-stone-600">
+                        <div className="mt-1.5 flex flex-wrap gap-3 text-xs text-slate-600">
                           {arrCredits.map((c, idx) => {
                             const person = c.person as Person
                             return (
@@ -345,7 +345,7 @@ export default async function WorkDetailPage({
 
                     <div className="flex flex-col items-end gap-2">
                       {typeof arr.difficulty === 'number' && (
-                        <span className="rounded-full bg-stone-100 px-3 py-1 text-xs font-semibold text-stone-800">
+                        <span className="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-800">
                           Difficulty {arr.difficulty} / 5
                         </span>
                       )}
@@ -353,18 +353,18 @@ export default async function WorkDetailPage({
                   </div>
 
                   {(arr.scoreLinks ?? []).length > 0 && (
-                    <div className="mt-3 flex flex-wrap gap-2 border-t border-stone-100 pt-3">
+                    <div className="mt-3 flex flex-wrap gap-2 border-t border-slate-100 pt-3">
                       {(arr.scoreLinks ?? []).map((link, idx) => (
                         <a
                           key={`${link.url}-${idx}`}
                           href={link.url}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs font-medium text-stone-800 transition hover:border-amber-800 hover:bg-white hover:text-amber-900"
+                          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-800 transition hover:border-amber-800 hover:bg-white hover:text-amber-900"
                         >
                           <ExternalLink className="h-3.5 w-3.5" />
                           <span>{link.label}</span>
-                          <span className="text-[11px] text-stone-500">
+                          <span className="text-[11px] text-slate-500">
                             · {labelFor(SCORE_ACCESS_OPTIONS, link.accessType)}
                           </span>
                         </a>
@@ -381,10 +381,10 @@ export default async function WorkDetailPage({
       <section className="mt-12 space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <h2 className="text-xl font-bold text-stone-900">
+            <h2 className="text-xl font-bold text-slate-900">
               Community Reviews ({allReviews.length})
             </h2>
-            <p className="text-sm text-stone-600">
+            <p className="text-sm text-slate-600">
               Filter notes by musical perspective or add your own evaluation.
             </p>
           </div>
@@ -393,8 +393,8 @@ export default async function WorkDetailPage({
             <Link
               href={`/works/${work.slug}`}
               className={`rounded-full px-3 py-1 font-medium ${!perspectiveFilter
-                  ? 'bg-stone-900 text-white'
-                  : 'border border-stone-200 bg-white text-stone-700 hover:bg-stone-50'
+                ? 'bg-slate-900 text-white'
+                : 'border border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
                 }`}
             >
               All ({allReviews.length})
@@ -406,8 +406,8 @@ export default async function WorkDetailPage({
                   key={p.value}
                   href={`/works/${work.slug}?perspective=${p.value}`}
                   className={`rounded-full px-3 py-1 font-medium ${perspectiveFilter === p.value
-                      ? 'bg-stone-900 text-white'
-                      : 'border border-stone-200 bg-white text-stone-700 hover:bg-stone-50'
+                    ? 'bg-slate-900 text-white'
+                    : 'border border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
                     }`}
                 >
                   {p.label} ({count})
@@ -427,7 +427,7 @@ export default async function WorkDetailPage({
         />
 
         {filteredReviews.length === 0 ? (
-          <p className="rounded-xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
+          <p className="rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-600">
             No reviews match this view yet. Be the first to share your experience!
           </p>
         ) : (
@@ -442,7 +442,7 @@ export default async function WorkDetailPage({
               return (
                 <article
                   key={rev.id}
-                  className="rounded-xl border border-stone-200 bg-white p-5"
+                  className="rounded-xl border border-slate-200 bg-white p-5"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
@@ -450,24 +450,24 @@ export default async function WorkDetailPage({
                         {reviewer ? (
                           <Link
                             href={`/u/${reviewer.username}`}
-                            className="font-semibold text-stone-900 hover:text-amber-900 hover:underline"
+                            className="font-semibold text-slate-900 hover:text-amber-900 hover:underline"
                           >
                             {reviewer.displayName}
                           </Link>
                         ) : (
-                          <span className="font-semibold text-stone-900">Member</span>
+                          <span className="font-semibold text-slate-900">Member</span>
                         )}
                         <span className="rounded-full bg-amber-900/10 px-2.5 py-0.5 text-xs font-semibold text-amber-950">
                           {labelFor(PERSPECTIVE_OPTIONS, rev.perspective)}
                         </span>
                         {typeof rev.perceivedDifficulty === 'number' && (
-                          <span className="rounded-full bg-stone-100 px-2.5 py-0.5 text-xs text-stone-700">
+                          <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-700">
                             Perceived Difficulty: {rev.perceivedDifficulty}/5
                           </span>
                         )}
                       </div>
                       {arr && (
-                        <p className="mt-1 text-xs text-stone-500">
+                        <p className="mt-1 text-xs text-slate-500">
                           Reviewed edition: {arr.editionTitle || labelFor(VOICING_OPTIONS, arr.voicingCategory)}
                         </p>
                       )}
@@ -476,10 +476,10 @@ export default async function WorkDetailPage({
                   </div>
 
                   {rev.title && (
-                    <h3 className="mt-3 text-base font-semibold text-stone-900">{rev.title}</h3>
+                    <h3 className="mt-3 text-base font-semibold text-slate-900">{rev.title}</h3>
                   )}
                   {rev.body && (
-                    <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-stone-700">
+                    <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-slate-700">
                       {rev.body}
                     </p>
                   )}

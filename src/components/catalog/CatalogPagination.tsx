@@ -47,10 +47,10 @@ export function CatalogPagination({
   const pageWindow = getPageWindow(page, totalPages)
 
   return (
-    <div className="flex flex-col items-center justify-between gap-3 border-t border-stone-200 pt-4 sm:flex-row">
-      <p className="text-xs text-stone-600 tabular-nums">
-        Showing <span className="font-semibold text-stone-900">{startIndex}–{endIndex}</span> of{' '}
-        <span className="font-semibold text-stone-900">{totalDocs}</span> compositions
+    <div className="flex flex-col items-center justify-between gap-3 border-t border-slate-200 pt-4 sm:flex-row">
+      <p className="text-xs text-slate-600 tabular-nums">
+        Showing <span className="font-semibold text-slate-900">{startIndex}–{endIndex}</span> of{' '}
+        <span className="font-semibold text-slate-900">{totalDocs}</span> compositions
       </p>
 
       {totalPages > 1 && (

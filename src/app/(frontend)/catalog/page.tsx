@@ -50,22 +50,22 @@ export default async function CatalogPage({
 
   return (
     <main className="mx-auto max-w-7xl space-y-4 px-4 py-6 sm:px-6">
-      <header className="flex flex-wrap items-end justify-between gap-2 border-b border-stone-200 pb-3">
+      <header className="flex flex-wrap items-end justify-between gap-2 border-b border-slate-200 pb-3">
         <div>
-          <h1 className="text-xl font-bold tracking-tight text-stone-900 sm:text-2xl">
+          <h1 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
             Choral Repertoire Catalog
           </h1>
-          <p className="mt-0.5 text-xs text-stone-600 sm:text-sm">
+          <p className="mt-0.5 text-xs text-slate-600 sm:text-sm">
             Browse, search, and compare canonical choral works by composer, period, genre, language, and forces.
           </p>
         </div>
-        <p className="text-xs text-stone-600 tabular-nums">
+        <p className="text-xs text-slate-600 tabular-nums">
           {totalDocs === 0 ? (
             '0 compositions'
           ) : (
             <>
-              <span className="font-semibold text-stone-900">{startIndex}–{endIndex}</span> of{' '}
-              <span className="font-semibold text-stone-900">{totalDocs}</span> compositions
+              <span className="font-semibold text-slate-900">{startIndex}–{endIndex}</span> of{' '}
+              <span className="font-semibold text-slate-900">{totalDocs}</span> compositions
               {filters.q ? ` matching “${filters.q}”` : ''}
             </>
           )}

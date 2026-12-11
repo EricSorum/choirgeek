@@ -58,9 +58,8 @@ function SortableHeader({
   return (
     <Link
       href={href}
-      className={`inline-flex items-center gap-1 font-semibold text-stone-700 hover:text-stone-950 ${
-        align === 'right' ? 'justify-end' : ''
-      }`}
+      className={`inline-flex items-center gap-1 font-semibold text-slate-700 hover:text-slate-950 ${align === 'right' ? 'justify-end' : ''
+        }`}
     >
       <span>{label}</span>
       {isAsc ? (
@@ -68,7 +67,7 @@ function SortableHeader({
       ) : isDesc ? (
         <ArrowDown className="size-3 text-primary" />
       ) : (
-        <ArrowUpDown className="size-3 text-stone-400" />
+        <ArrowUpDown className="size-3 text-slate-400" />
       )}
     </Link>
   )
@@ -77,9 +76,9 @@ function SortableHeader({
 export function CatalogTable({ works, filters, startIndex }: Props) {
   if (works.length === 0) {
     return (
-      <div className="rounded-md border border-stone-200 bg-white p-10 text-center">
-        <p className="text-base font-semibold text-stone-900">No compositions matched</p>
-        <p className="mt-1 text-sm text-stone-600">
+      <div className="rounded-md border border-slate-200 bg-white p-10 text-center">
+        <p className="text-base font-semibold text-slate-900">No compositions matched</p>
+        <p className="mt-1 text-sm text-slate-600">
           Adjust your search query or clear active filters to view the full repertoire catalog.
         </p>
         <Link
@@ -93,11 +92,11 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
   }
 
   return (
-    <div className="overflow-hidden rounded-md border border-stone-200 bg-white">
+    <div className="overflow-hidden rounded-md border border-slate-200 bg-white">
       <Table>
-        <TableHeader className="bg-stone-100/90">
-          <TableRow className="border-stone-200 hover:bg-stone-100/90">
-            <TableHead className="hidden h-9 w-11 px-2.5 text-right text-[11px] uppercase tracking-wider text-stone-500 sm:table-cell">
+        <TableHeader className="bg-slate-100/90">
+          <TableRow className="border-slate-200 hover:bg-slate-100/90">
+            <TableHead className="hidden h-9 w-11 px-2.5 text-right text-[11px] uppercase tracking-wider text-slate-500 sm:table-cell">
               #
             </TableHead>
             <TableHead className="hidden h-9 w-12 px-2 sm:table-cell">
@@ -117,10 +116,10 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
             <TableHead className="hidden h-9 px-3 text-xs md:table-cell">
               <SortableHeader label="Period" ascKey="period" descKey="-period" filters={filters} />
             </TableHead>
-            <TableHead className="hidden h-9 px-3 text-xs font-semibold text-stone-700 lg:table-cell">
+            <TableHead className="hidden h-9 px-3 text-xs font-semibold text-slate-700 lg:table-cell">
               Genre
             </TableHead>
-            <TableHead className="hidden h-9 px-3 text-xs font-semibold text-stone-700 xl:table-cell">
+            <TableHead className="hidden h-9 px-3 text-xs font-semibold text-slate-700 xl:table-cell">
               Voicing / Accomp.
             </TableHead>
             <TableHead className="hidden h-9 w-20 px-3 text-right text-xs lg:table-cell">
@@ -175,9 +174,9 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
             return (
               <TableRow
                 key={work.id}
-                className="border-stone-200/80 odd:bg-white even:bg-stone-50/40 hover:bg-amber-50/40"
+                className="border-slate-200/80 odd:bg-white even:bg-slate-50/40 hover:bg-amber-50/40"
               >
-                <TableCell className="hidden px-2.5 py-2 text-right text-xs font-medium tabular-nums text-stone-400 sm:table-cell">
+                <TableCell className="hidden px-2.5 py-2 text-right text-xs font-medium tabular-nums text-slate-400 sm:table-cell">
                   {rank}
                 </TableCell>
 
@@ -185,7 +184,7 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                   <Link
                     href={`/works/${work.slug}`}
                     aria-label={work.title}
-                    className="flex h-10 w-9 items-center justify-center rounded-xs border border-stone-200 bg-stone-100/70 text-stone-400 transition hover:border-amber-800/40 hover:text-amber-900"
+                    className="flex h-10 w-9 items-center justify-center rounded-xs border border-slate-200 bg-slate-100/70 text-slate-400 transition hover:border-amber-800/40 hover:text-amber-900"
                   >
                     <Music className="size-4" />
                   </Link>
@@ -194,17 +193,17 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                 <TableCell className="max-w-[340px] whitespace-normal px-3 py-2 align-middle">
                   <Link
                     href={`/works/${work.slug}`}
-                    className="text-sm font-semibold leading-snug text-stone-900 hover:text-primary hover:underline"
+                    className="text-sm font-semibold leading-snug text-slate-900 hover:text-primary hover:underline"
                   >
                     {work.title}
                   </Link>
                   {subParts.length > 0 && (
-                    <p className="mt-0.5 truncate text-[11px] text-stone-500">
+                    <p className="mt-0.5 truncate text-[11px] text-slate-500">
                       {subParts.join(' · ')}
                     </p>
                   )}
 
-                  <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-stone-600 md:hidden">
+                  <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-600 md:hidden">
                     {composers.length > 0 && (
                       <span>
                         {composers.map((person, idx) => (
@@ -212,7 +211,7 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                             {idx > 0 && ', '}
                             <Link
                               href={`/people/${person.slug}`}
-                              className="font-medium text-stone-700 hover:underline"
+                              className="font-medium text-slate-700 hover:underline"
                             >
                               {person.name}
                             </Link>
@@ -221,13 +220,13 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                       </span>
                     )}
                     {periodLabel && (
-                      <span className="text-[11px] text-stone-500">· {periodLabel}</span>
+                      <span className="text-[11px] text-slate-500">· {periodLabel}</span>
                     )}
                     {genres.slice(0, 1).map((g) => (
                       <Badge
                         key={g.id}
                         variant="outline"
-                        className="rounded-xs px-1.5 py-0 text-[10px] font-normal text-stone-600"
+                        className="rounded-xs px-1.5 py-0 text-[10px] font-normal text-slate-600"
                       >
                         {g.name}
                       </Badge>
@@ -235,7 +234,7 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                   </div>
                 </TableCell>
 
-                <TableCell className="hidden max-w-[220px] whitespace-normal px-3 py-2 align-middle text-xs text-stone-700 md:table-cell">
+                <TableCell className="hidden max-w-[220px] whitespace-normal px-3 py-2 align-middle text-xs text-slate-700 md:table-cell">
                   {composers.length > 0 ? (
                     <div className="leading-snug">
                       {composers.map((person, idx) => (
@@ -243,7 +242,7 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                           {idx > 0 && ', '}
                           <Link
                             href={`/people/${person.slug}`}
-                            className="font-medium text-stone-800 hover:text-primary hover:underline"
+                            className="font-medium text-slate-800 hover:text-primary hover:underline"
                           >
                             {person.name}
                           </Link>
@@ -251,12 +250,12 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                       ))}
                     </div>
                   ) : (
-                    <span className="text-stone-400">—</span>
+                    <span className="text-slate-400">—</span>
                   )}
                 </TableCell>
 
-                <TableCell className="hidden px-3 py-2 align-middle text-xs text-stone-600 md:table-cell">
-                  {periodLabel ?? <span className="text-stone-400">—</span>}
+                <TableCell className="hidden px-3 py-2 align-middle text-xs text-slate-600 md:table-cell">
+                  {periodLabel ?? <span className="text-slate-400">—</span>}
                 </TableCell>
 
                 <TableCell className="hidden max-w-[200px] whitespace-normal px-3 py-2 align-middle lg:table-cell">
@@ -269,17 +268,17 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                         <Badge
                           key={g.id}
                           variant="outline"
-                          className="rounded-xs border-stone-200 bg-white px-1.5 py-0 text-[11px] font-normal text-stone-700"
+                          className="rounded-xs border-slate-200 bg-white px-1.5 py-0 text-[11px] font-normal text-slate-700"
                         >
                           {g.name}
                         </Badge>
                       ))}
                       {genres.length > 2 && (
-                        <span className="text-[11px] text-stone-400">+{genres.length - 2}</span>
+                        <span className="text-[11px] text-slate-400">+{genres.length - 2}</span>
                       )}
                     </div>
                   ) : (
-                    <span className="text-xs text-stone-400">—</span>
+                    <span className="text-xs text-slate-400">—</span>
                   )}
                 </TableCell>
 
@@ -299,22 +298,22 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                         <Badge
                           key={a}
                           variant="secondary"
-                          className="rounded-xs px-1.5 py-0 text-[11px] font-normal text-stone-700"
+                          className="rounded-xs px-1.5 py-0 text-[11px] font-normal text-slate-700"
                         >
                           {a}
                         </Badge>
                       ))}
                     </div>
                   ) : (
-                    <span className="text-xs text-stone-400">—</span>
+                    <span className="text-xs text-slate-400">—</span>
                   )}
                 </TableCell>
 
-                <TableCell className="hidden px-3 py-2 text-right align-middle text-xs tabular-nums text-stone-600 lg:table-cell">
+                <TableCell className="hidden px-3 py-2 text-right align-middle text-xs tabular-nums text-slate-600 lg:table-cell">
                   {work.durationSeconds ? (
                     formatDuration(work.durationSeconds)
                   ) : (
-                    <span className="text-stone-400">—</span>
+                    <span className="text-slate-400">—</span>
                   )}
                 </TableCell>
 
@@ -324,12 +323,12 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                       <span className="inline-block rounded-xs bg-primary px-1.5 py-0.5 text-xs font-bold leading-none text-primary-foreground">
                         {(work.ratingAverage ?? 0).toFixed(1)}
                       </span>
-                      <span className="mt-0.5 text-[10px] text-stone-500">
+                      <span className="mt-0.5 text-[10px] text-slate-500">
                         {work.ratingCount} {work.ratingCount === 1 ? 'rating' : 'ratings'}
                       </span>
                     </div>
                   ) : (
-                    <span className="text-xs text-stone-400" title="No community ratings yet">
+                    <span className="text-xs text-slate-400" title="No community ratings yet">
                       —
                     </span>
                   )}

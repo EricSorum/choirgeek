@@ -11,7 +11,7 @@ export default function CatalogLoading() {
         <Skeleton className="h-4 w-40" />
       </div>
 
-      <div className="mb-4 rounded-md border border-stone-200 bg-white p-3">
+      <div className="mb-4 rounded-md border border-slate-200 bg-white p-3">
         <div className="flex gap-2">
           <Skeleton className="h-8 flex-1" />
           <Skeleton className="h-8 w-20" />
@@ -24,11 +24,11 @@ export default function CatalogLoading() {
         </div>
       </div>
 
-      <div className="overflow-hidden rounded-md border border-stone-200 bg-white">
-        <div className="border-b border-stone-200 bg-stone-100/90 px-3 py-2.5">
+      <div className="overflow-hidden rounded-md border border-slate-200 bg-white">
+        <div className="border-b border-slate-200 bg-slate-100/90 px-3 py-2.5">
           <Skeleton className="h-4 w-full" />
         </div>
-        <div className="divide-y divide-stone-100">
+        <div className="divide-y divide-slate-100">
           {Array.from({ length: 10 }).map((_, i) => (
             <div key={i} className="flex items-center gap-3 px-3 py-2.5">
               <Skeleton className="h-4 w-6" />

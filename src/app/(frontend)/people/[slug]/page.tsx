@@ -91,25 +91,25 @@ export default async function PersonDetailPage({
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-      <nav className="mb-4 text-xs text-stone-500">
+      <nav className="mb-4 text-xs text-slate-500">
         <Link href="/people" className="hover:text-amber-900 hover:underline">
           People
         </Link>
         <span className="mx-2">/</span>
-        <span className="text-stone-800">{person.name}</span>
+        <span className="text-slate-800">{person.name}</span>
       </nav>
 
-      <header className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
+      <header className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <h1 className="text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
+            <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
               {person.name}
             </h1>
-            <p className="mt-1 text-sm text-stone-500">
+            <p className="mt-1 text-sm text-slate-500">
               {[person.nationality, dates].filter(Boolean).join(' · ')}
             </p>
             {altNames.length > 0 && (
-              <p className="mt-1 text-xs text-stone-500">
+              <p className="mt-1 text-xs text-slate-500">
                 Alternate spellings: {altNames.join(' · ')}
               </p>
             )}
@@ -120,7 +120,7 @@ export default async function PersonDetailPage({
               href={person.provenance.sourceUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1 rounded-lg border border-stone-200 px-3 py-1.5 text-xs font-medium text-amber-900 hover:bg-stone-50"
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-amber-900 hover:bg-slate-50"
             >
               External biography
               <ExternalLink className="h-3.5 w-3.5" />
@@ -129,13 +129,13 @@ export default async function PersonDetailPage({
         </div>
 
         {person.bio && (
-          <p className="mt-4 text-sm leading-relaxed text-stone-700 sm:text-base">{person.bio}</p>
+          <p className="mt-4 text-sm leading-relaxed text-slate-700 sm:text-base">{person.bio}</p>
         )}
       </header>
 
       {composedWorks.length > 0 && (
         <section className="mt-10">
-          <h2 className="text-xl font-bold text-stone-900">
+          <h2 className="text-xl font-bold text-slate-900">
             Compositions ({composedWorks.length})
           </h2>
           <div className="mt-4 grid gap-4 md:grid-cols-2">
@@ -148,7 +148,7 @@ export default async function PersonDetailPage({
 
       {textWorks.length > 0 && (
         <section className="mt-10">
-          <h2 className="text-xl font-bold text-stone-900">
+          <h2 className="text-xl font-bold text-slate-900">
             Texts, Lyrics &amp; Translations ({textWorks.length})
           </h2>
           <div className="mt-4 grid gap-4 md:grid-cols-2">
@@ -166,7 +166,7 @@ export default async function PersonDetailPage({
 
       {arrRes.docs.length > 0 && (
         <section className="mt-10">
-          <h2 className="text-xl font-bold text-stone-900">
+          <h2 className="text-xl font-bold text-slate-900">
             Arrangements &amp; Editions ({arrRes.docs.length})
           </h2>
           <div className="mt-4 space-y-3">
@@ -183,7 +183,7 @@ export default async function PersonDetailPage({
               return (
                 <div
                   key={arr.id}
-                  className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-stone-200 bg-white p-4"
+                  className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4"
                 >
                   <div>
                     <div className="flex items-center gap-2">
@@ -193,13 +193,13 @@ export default async function PersonDetailPage({
                       {parent ? (
                         <Link
                           href={`/works/${parent.slug}`}
-                          className="font-semibold text-stone-900 hover:text-amber-900 hover:underline"
+                          className="font-semibold text-slate-900 hover:text-amber-900 hover:underline"
                         >
                           {parent.title}
                         </Link>
                       ) : null}
                     </div>
-                    <p className="mt-1 text-xs text-stone-600">
+                    <p className="mt-1 text-xs text-slate-600">
                       {arr.editionTitle} · Role: {labelFor(ARRANGEMENT_CREDIT_ROLES, role)}
                     </p>
                   </div>

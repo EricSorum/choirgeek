@@ -18,7 +18,7 @@ export function LoginForm({ nextPath }: { nextPath: string }) {
     <form action={action} className="space-y-4">
       <input type="hidden" name="next" value={nextPath} />
       <div>
-        <label htmlFor="login-email" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="login-email" className="block text-xs font-medium text-slate-700">
           Email
         </label>
         <input
@@ -27,12 +27,12 @@ export function LoginForm({ nextPath }: { nextPath: string }) {
           type="email"
           required
           autoComplete="email"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
       <div>
-        <label htmlFor="login-password" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="login-password" className="block text-xs font-medium text-slate-700">
           Password
         </label>
         <input
@@ -41,7 +41,7 @@ export function LoginForm({ nextPath }: { nextPath: string }) {
           type="password"
           required
           autoComplete="current-password"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
@@ -59,7 +59,7 @@ export function LoginForm({ nextPath }: { nextPath: string }) {
         {isPending ? 'Signing in…' : 'Sign in'}
       </button>
 
-      <p className="text-center text-xs text-stone-600">
+      <p className="text-center text-xs text-slate-600">
         New to ChoirGeek?{' '}
         <Link href="/register" className="font-semibold text-amber-900 hover:underline">
           Create an account
@@ -75,7 +75,7 @@ export function RegisterForm() {
   return (
     <form action={action} className="space-y-4">
       <div>
-        <label htmlFor="reg-displayName" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="reg-displayName" className="block text-xs font-medium text-slate-700">
           Display Name *
         </label>
         <input
@@ -84,12 +84,12 @@ export function RegisterForm() {
           type="text"
           required
           placeholder="e.g. Elena Rostova"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
       <div>
-        <label htmlFor="reg-username" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="reg-username" className="block text-xs font-medium text-slate-700">
           Username *
         </label>
         <input
@@ -98,12 +98,12 @@ export function RegisterForm() {
           type="text"
           required
           placeholder="e.g. elena_soprano"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
       <div>
-        <label htmlFor="reg-email" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="reg-email" className="block text-xs font-medium text-slate-700">
           Email *
         </label>
         <input
@@ -112,12 +112,12 @@ export function RegisterForm() {
           type="email"
           required
           autoComplete="email"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
       <div>
-        <label htmlFor="reg-password" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="reg-password" className="block text-xs font-medium text-slate-700">
           Password * (min 8 characters)
         </label>
         <input
@@ -127,19 +127,19 @@ export function RegisterForm() {
           required
           minLength={8}
           autoComplete="new-password"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
       <fieldset>
-        <legend className="text-xs font-medium text-stone-700">
+        <legend className="text-xs font-medium text-slate-700">
           How do you participate in choral music?
         </legend>
         <div className="mt-2 grid grid-cols-2 gap-2">
           {PERSPECTIVE_OPTIONS.map((p) => (
             <label
               key={p.value}
-              className="flex items-center gap-2 rounded-lg border border-stone-200 px-3 py-2 text-xs font-medium text-stone-700 hover:bg-stone-50"
+              className="flex items-center gap-2 rounded-lg border border-slate-200 px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50"
             >
               <input type="checkbox" name="perspectives" value={p.value} />
               <span>{p.label}</span>
@@ -162,7 +162,7 @@ export function RegisterForm() {
         {isPending ? 'Creating account…' : 'Create Account'}
       </button>
 
-      <p className="text-center text-xs text-stone-600">
+      <p className="text-center text-xs text-slate-600">
         Already have an account?{' '}
         <Link href="/login" className="font-semibold text-amber-900 hover:underline">
           Sign in
@@ -182,7 +182,7 @@ export function AccountProfileForm({ user }: { user: User }) {
   return (
     <form action={action} className="space-y-4">
       <div>
-        <label htmlFor="acc-displayName" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="acc-displayName" className="block text-xs font-medium text-slate-700">
           Display Name *
         </label>
         <input
@@ -191,12 +191,12 @@ export function AccountProfileForm({ user }: { user: User }) {
           type="text"
           required
           defaultValue={user.displayName}
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
       <div>
-        <label htmlFor="acc-location" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="acc-location" className="block text-xs font-medium text-slate-700">
           Location (optional)
         </label>
         <input
@@ -205,17 +205,17 @@ export function AccountProfileForm({ user }: { user: User }) {
           type="text"
           defaultValue={user.location ?? ''}
           placeholder="e.g. Chicago, IL"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 
       <fieldset>
-        <legend className="text-xs font-medium text-stone-700">Musical Perspectives</legend>
+        <legend className="text-xs font-medium text-slate-700">Musical Perspectives</legend>
         <div className="mt-2 grid grid-cols-2 gap-2">
           {PERSPECTIVE_OPTIONS.map((p) => (
             <label
               key={p.value}
-              className="flex items-center gap-2 rounded-lg border border-stone-200 px-3 py-2 text-xs font-medium text-stone-700 hover:bg-stone-50"
+              className="flex items-center gap-2 rounded-lg border border-slate-200 px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-50"
             >
               <input
                 type="checkbox"
@@ -230,7 +230,7 @@ export function AccountProfileForm({ user }: { user: User }) {
       </fieldset>
 
       <div>
-        <label htmlFor="acc-bio" className="block text-xs font-medium text-stone-700">
+        <label htmlFor="acc-bio" className="block text-xs font-medium text-slate-700">
           Bio (optional)
         </label>
         <textarea
@@ -239,7 +239,7 @@ export function AccountProfileForm({ user }: { user: User }) {
           rows={3}
           defaultValue={user.bio ?? ''}
           placeholder="Tell other musicians about your choir, voice part, or choral tastes…"
-          className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
         />
       </div>
 

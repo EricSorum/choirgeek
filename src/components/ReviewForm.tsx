@@ -35,9 +35,9 @@ export function ReviewForm({
 
   if (!isLoggedIn) {
     return (
-      <div className="rounded-xl border border-stone-200 bg-white p-5">
-        <h3 className="text-base font-semibold text-stone-900">Share Your Experience</h3>
-        <p className="mt-1 text-sm text-stone-600">
+      <div className="rounded-xl border border-slate-200 bg-white p-5">
+        <h3 className="text-base font-semibold text-slate-900">Share Your Experience</h3>
+        <p className="mt-1 text-sm text-slate-600">
           Have you conducted, sung, or listened to this work? Sign in to rate it and help other musicians evaluate it.
         </p>
         <div className="mt-4 flex gap-3">
@@ -49,7 +49,7 @@ export function ReviewForm({
           </Link>
           <Link
             href="/register"
-            className="rounded-lg border border-stone-200 px-4 py-2 text-sm font-medium text-stone-700 hover:bg-stone-50"
+            className="rounded-lg border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
           >
             Create Account
           </Link>
@@ -64,9 +64,9 @@ export function ReviewForm({
       : existingReview?.arrangement
 
   return (
-    <div className="rounded-xl border border-stone-200 bg-white p-5">
+    <div className="rounded-xl border border-slate-200 bg-white p-5">
       <div className="flex items-center justify-between gap-2">
-        <h3 className="text-base font-semibold text-stone-900">
+        <h3 className="text-base font-semibold text-slate-900">
           {existingReview ? 'Edit Your Review' : 'Rate & Review This Work'}
         </h3>
         {existingReview && (
@@ -77,7 +77,7 @@ export function ReviewForm({
           >
             <button
               type="submit"
-              className="inline-flex items-center gap-1 text-xs font-medium text-stone-500 hover:text-red-700"
+              className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-red-700"
             >
               <Trash2 className="h-3.5 w-3.5" />
               Delete review
@@ -92,7 +92,7 @@ export function ReviewForm({
         <input type="hidden" name="rating" value={rating} />
 
         <div>
-          <span className="block text-xs font-medium text-stone-600">Your Rating *</span>
+          <span className="block text-xs font-medium text-slate-600">Your Rating *</span>
           <div className="mt-1.5 flex items-center gap-1">
             {[1, 2, 3, 4, 5].map((n) => {
               const filled = (hoverRating || rating) >= n
@@ -107,29 +107,28 @@ export function ReviewForm({
                   className="p-0.5 transition hover:scale-110"
                 >
                   <Star
-                    className={`h-6 w-6 ${
-                      filled ? 'fill-amber-500 text-amber-500' : 'fill-stone-200 text-stone-200'
-                    }`}
+                    className={`h-6 w-6 ${filled ? 'fill-amber-500 text-amber-500' : 'fill-slate-200 text-slate-200'
+                      }`}
                   />
                 </button>
               )
             })}
             {rating > 0 && (
-              <span className="ml-2 text-xs font-medium text-stone-600">{rating} / 5</span>
+              <span className="ml-2 text-xs font-medium text-slate-600">{rating} / 5</span>
             )}
           </div>
         </div>
 
         <div className="grid gap-3 sm:grid-cols-3">
           <div>
-            <label htmlFor="rev-perspective" className="block text-xs font-medium text-stone-600">
+            <label htmlFor="rev-perspective" className="block text-xs font-medium text-slate-600">
               Your Perspective *
             </label>
             <select
               id="rev-perspective"
               name="perspective"
               defaultValue={existingReview?.perspective ?? defaultPerspective}
-              className="mt-1 w-full rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
             >
               {PERSPECTIVE_OPTIONS.map((o) => (
                 <option key={o.value} value={o.value}>
@@ -140,14 +139,14 @@ export function ReviewForm({
           </div>
 
           <div>
-            <label htmlFor="rev-arrangement" className="block text-xs font-medium text-stone-600">
+            <label htmlFor="rev-arrangement" className="block text-xs font-medium text-slate-600">
               Arrangement / Edition (optional)
             </label>
             <select
               id="rev-arrangement"
               name="arrangementId"
               defaultValue={existingArrId ? String(existingArrId) : ''}
-              className="mt-1 w-full rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
             >
               <option value="">Composition in general</option>
               {arrangements.map((arr) => (
@@ -159,7 +158,7 @@ export function ReviewForm({
           </div>
 
           <div>
-            <label htmlFor="rev-difficulty" className="block text-xs font-medium text-stone-600">
+            <label htmlFor="rev-difficulty" className="block text-xs font-medium text-slate-600">
               Perceived Difficulty (optional)
             </label>
             <select
@@ -170,7 +169,7 @@ export function ReviewForm({
                   ? String(existingReview.perceivedDifficulty)
                   : ''
               }
-              className="mt-1 w-full rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
             >
               <option value="">Not specified</option>
               {DIFFICULTY_OPTIONS.map((o) => (
@@ -183,7 +182,7 @@ export function ReviewForm({
         </div>
 
         <div>
-          <label htmlFor="rev-title" className="block text-xs font-medium text-stone-600">
+          <label htmlFor="rev-title" className="block text-xs font-medium text-slate-600">
             Headline (optional)
           </label>
           <input
@@ -192,12 +191,12 @@ export function ReviewForm({
             type="text"
             defaultValue={existingReview?.title ?? ''}
             placeholder="e.g., Rewarding blend work for an intermediate SATB choir"
-            className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
           />
         </div>
 
         <div>
-          <label htmlFor="rev-body" className="block text-xs font-medium text-stone-600">
+          <label htmlFor="rev-body" className="block text-xs font-medium text-slate-600">
             Review / Rehearsal &amp; Listening Notes (optional)
           </label>
           <textarea
@@ -206,7 +205,7 @@ export function ReviewForm({
             rows={3}
             defaultValue={existingReview?.body ?? ''}
             placeholder="Share vocal range demands, tuning challenges, programming fit, or what stood out to you…"
-            className="mt-1 w-full rounded-lg border border-stone-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
           />
         </div>
 

@@ -20,18 +20,18 @@ export function RatingHearts({
             key={n}
             className={`${iconClass} ${n <= Math.round(value)
               ? 'fill-red-500 text-red-500'
-              : 'fill-stone-200 text-stone-200'
+              : 'fill-slate-200 text-slate-200'
               }`}
           />
         ))}
       </div>
       {value > 0 ? (
-        <span className="text-xs font-semibold text-stone-800">{value.toFixed(1)}</span>
+        <span className="text-xs font-semibold text-slate-800">{value.toFixed(1)}</span>
       ) : (
-        <span className="text-xs text-stone-400">No ratings</span>
+        <span className="text-xs text-slate-400">No ratings</span>
       )}
       {typeof count === 'number' && count > 0 && (
-        <span className="text-xs text-stone-500">({count})</span>
+        <span className="text-xs text-slate-500">({count})</span>
       )}
     </div>
   )

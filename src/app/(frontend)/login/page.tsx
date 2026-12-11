@@ -21,9 +21,9 @@ export default async function LoginPage({
 
   return (
     <main className="mx-auto max-w-md px-4 py-14 sm:px-6">
-      <div className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
-        <h1 className="text-2xl font-bold tracking-tight text-stone-900">Sign in to ChoirGeek</h1>
-        <p className="mt-1 text-sm text-stone-600">
+      <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+        <h1 className="text-2xl font-bold tracking-tight text-slate-900">Sign in to ChoirGeek</h1>
+        <p className="mt-1 text-sm text-slate-600">
           Rate works, save personal repertoire lists, and share your perspective.
         </p>
         <div className="mt-6">

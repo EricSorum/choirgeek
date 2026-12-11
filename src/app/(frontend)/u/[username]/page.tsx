@@ -86,13 +86,13 @@ export default async function UserProfilePage({
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
-      <header className="rounded-2xl border border-stone-200 bg-white p-6 sm:p-8">
+      <header className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <h1 className="text-2xl font-bold tracking-tight text-stone-900 sm:text-3xl">
+            <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
               {profile.displayName}
             </h1>
-            <p className="mt-1 text-sm text-stone-500">@{profile.username}</p>
+            <p className="mt-1 text-sm text-slate-500">@{profile.username}</p>
 
             <div className="mt-3 flex flex-wrap items-center gap-2">
               {(profile.musicalPerspectives ?? []).map((p) => (
@@ -104,7 +104,7 @@ export default async function UserProfilePage({
                 </span>
               ))}
               {profile.location && (
-                <span className="inline-flex items-center gap-1 text-xs text-stone-500">
+                <span className="inline-flex items-center gap-1 text-xs text-slate-500">
                   <MapPin className="h-3.5 w-3.5" />
                   {profile.location}
                 </span>
@@ -115,7 +115,7 @@ export default async function UserProfilePage({
           {isOwnProfile && (
             <Link
               href="/account"
-              className="rounded-lg border border-stone-200 px-3.5 py-1.5 text-xs font-semibold text-stone-700 hover:bg-stone-50"
+              className="rounded-lg border border-slate-200 px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
             >
               Edit Profile
             </Link>
@@ -123,31 +123,31 @@ export default async function UserProfilePage({
         </div>
 
         {profile.bio && (
-          <p className="mt-4 text-sm leading-relaxed text-stone-700">{profile.bio}</p>
+          <p className="mt-4 text-sm leading-relaxed text-slate-700">{profile.bio}</p>
         )}
       </header>
 
       <section className="mt-10">
-        <h2 className="text-xl font-bold text-stone-900">Personal Repertoire Lists</h2>
+        <h2 className="text-xl font-bold text-slate-900">Personal Repertoire Lists</h2>
         <div className="mt-4 grid gap-5 md:grid-cols-2">
           {itemsByShelf.map((shelf) => (
             <div
               key={shelf.value}
-              className="rounded-xl border border-stone-200 bg-white p-5"
+              className="rounded-xl border border-slate-200 bg-white p-5"
             >
               <div className="flex items-center justify-between">
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-stone-800">
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-slate-800">
                   {shelf.label}
                 </h3>
-                <span className="rounded-full bg-stone-100 px-2.5 py-0.5 text-xs font-medium text-stone-600">
+                <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">
                   {shelf.items.length}
                 </span>
               </div>
 
               {shelf.items.length === 0 ? (
-                <p className="mt-3 text-xs text-stone-500">No works saved in this list yet.</p>
+                <p className="mt-3 text-xs text-slate-500">No works saved in this list yet.</p>
               ) : (
-                <ul className="mt-3 divide-y divide-stone-100">
+                <ul className="mt-3 divide-y divide-slate-100">
                   {shelf.items.map((item) => {
                     const comp =
                       item.composition && typeof item.composition === 'object'
@@ -162,15 +162,15 @@ export default async function UserProfilePage({
                       <li key={`${shelf.value}-${item.id}`} className="py-2.5">
                         <Link
                           href={`/works/${comp.slug}`}
-                          className="text-sm font-semibold text-stone-900 hover:text-amber-900"
+                          className="text-sm font-semibold text-slate-900 hover:text-amber-900"
                         >
                           {comp.title}
                         </Link>
                         {composer && (
-                          <p className="text-xs text-stone-500">{composer.name}</p>
+                          <p className="text-xs text-slate-500">{composer.name}</p>
                         )}
                         {item.notes && (
-                          <p className="mt-1 text-xs italic text-stone-600">“{item.notes}”</p>
+                          <p className="mt-1 text-xs italic text-slate-600">“{item.notes}”</p>
                         )}
                       </li>
                     )
@@ -183,11 +183,11 @@ export default async function UserProfilePage({
       </section>
 
       <section className="mt-10">
-        <h2 className="text-xl font-bold text-stone-900">
+        <h2 className="text-xl font-bold text-slate-900">
           Reviews &amp; Ratings ({reviewsRes.docs.length})
         </h2>
         {reviewsRes.docs.length === 0 ? (
-          <p className="mt-4 rounded-xl border border-stone-200 bg-white p-6 text-sm text-stone-600">
+          <p className="mt-4 rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-600">
             No published reviews yet.
           </p>
         ) : (
@@ -200,14 +200,14 @@ export default async function UserProfilePage({
               return (
                 <article
                   key={rev.id}
-                  className="rounded-xl border border-stone-200 bg-white p-5"
+                  className="rounded-xl border border-slate-200 bg-white p-5"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
                       {comp && (
                         <Link
                           href={`/works/${comp.slug}`}
-                          className="text-base font-semibold text-stone-900 hover:text-amber-900"
+                          className="text-base font-semibold text-slate-900 hover:text-amber-900"
                         >
                           {comp.title}
                         </Link>
@@ -221,10 +221,10 @@ export default async function UserProfilePage({
                     <RatingHearts rating={rev.rating} />
                   </div>
                   {rev.title && (
-                    <h3 className="mt-3 text-sm font-semibold text-stone-900">{rev.title}</h3>
+                    <h3 className="mt-3 text-sm font-semibold text-slate-900">{rev.title}</h3>
                   )}
                   {rev.body && (
-                    <p className="mt-1.5 text-sm leading-relaxed text-stone-700">{rev.body}</p>
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate-700">{rev.body}</p>
                   )}
                 </article>
               )
