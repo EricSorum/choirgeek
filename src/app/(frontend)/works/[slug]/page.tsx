@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ExternalLink, ShieldCheck } from 'lucide-react'
-import { RatingStars } from '@/components/RatingStars'
+import { RatingHearts } from '@/components/RatingHearts'
 import { ReviewForm } from '@/components/ReviewForm'
 import { ShelfSelector } from '@/components/ShelfSelector'
 import { getCurrentUser } from '@/lib/auth'
@@ -86,18 +86,18 @@ export default async function WorkDetailPage({
     }),
     currentUser
       ? payload.find({
-          collection: 'collection-items',
-          where: {
-            and: [
-              { user: { equals: currentUser.id } },
-              { composition: { equals: work.id } },
-            ],
-          },
-          limit: 1,
-          depth: 0,
-          user: currentUser,
-          overrideAccess: false,
-        })
+        collection: 'collection-items',
+        where: {
+          and: [
+            { user: { equals: currentUser.id } },
+            { composition: { equals: work.id } },
+          ],
+        },
+        limit: 1,
+        depth: 0,
+        user: currentUser,
+        overrideAccess: false,
+      })
       : Promise.resolve(null),
   ])
 
@@ -109,9 +109,9 @@ export default async function WorkDetailPage({
 
   const existingUserReview = currentUser
     ? (allReviews.find((r) => {
-        const uId = typeof r.user === 'object' && r.user ? r.user.id : r.user
-        return uId === currentUser.id
-      }) ?? null)
+      const uId = typeof r.user === 'object' && r.user ? r.user.id : r.user
+      return uId === currentUser.id
+    }) ?? null)
     : null
 
   const userCollectionItem = userCollectionRes?.docs[0] ?? null
@@ -185,7 +185,7 @@ export default async function WorkDetailPage({
           </div>
 
           <div className="rounded-xl border border-stone-200 bg-stone-50 px-4 py-3 text-right">
-            <RatingStars rating={work.ratingAverage} count={work.ratingCount} size="md" />
+            <RatingHearts rating={work.ratingAverage} count={work.ratingCount} size="md" />
             <p className="mt-1 text-xs text-stone-500">
               {work.reviewCount ?? 0} written {(work.reviewCount ?? 0) === 1 ? 'review' : 'reviews'}
             </p>
@@ -392,11 +392,10 @@ export default async function WorkDetailPage({
           <div className="flex flex-wrap gap-1.5 text-xs">
             <Link
               href={`/works/${work.slug}`}
-              className={`rounded-full px-3 py-1 font-medium ${
-                !perspectiveFilter
+              className={`rounded-full px-3 py-1 font-medium ${!perspectiveFilter
                   ? 'bg-stone-900 text-white'
                   : 'border border-stone-200 bg-white text-stone-700 hover:bg-stone-50'
-              }`}
+                }`}
             >
               All ({allReviews.length})
             </Link>
@@ -406,11 +405,10 @@ export default async function WorkDetailPage({
                 <Link
                   key={p.value}
                   href={`/works/${work.slug}?perspective=${p.value}`}
-                  className={`rounded-full px-3 py-1 font-medium ${
-                    perspectiveFilter === p.value
+                  className={`rounded-full px-3 py-1 font-medium ${perspectiveFilter === p.value
                       ? 'bg-stone-900 text-white'
                       : 'border border-stone-200 bg-white text-stone-700 hover:bg-stone-50'
-                  }`}
+                    }`}
                 >
                   {p.label} ({count})
                 </Link>
@@ -474,7 +472,7 @@ export default async function WorkDetailPage({
                         </p>
                       )}
                     </div>
-                    <RatingStars rating={rev.rating} />
+                    <RatingHearts rating={rev.rating} />
                   </div>
 
                   {rev.title && (

@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ArrowRight, BookOpen, Search, Star, Users } from 'lucide-react'
-import { RatingStars } from '@/components/RatingStars'
+import { RatingHearts } from '@/components/RatingHearts'
 import { WorkCard } from '@/components/WorkCard'
 import { PERSPECTIVE_OPTIONS, labelFor } from '@/lib/constants'
 import { getPayloadClient } from '@/lib/payload'
@@ -182,7 +182,7 @@ export default async function HomePage() {
                         </span>
                       </div>
                     </div>
-                    <RatingStars rating={rev.rating} />
+                    <RatingHearts rating={rev.rating} />
                   </div>
                   {rev.title && (
                     <p className="mt-3 text-sm font-semibold text-stone-800">{rev.title}</p>

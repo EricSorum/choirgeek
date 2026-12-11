@@ -1,6 +1,6 @@
-import { Star } from 'lucide-react'
+import { Heart } from 'lucide-react'
 
-export function RatingStars({
+export function RatingHearts({
   rating,
   count,
   size = 'sm',
@@ -14,15 +14,14 @@ export function RatingStars({
 
   return (
     <div className="inline-flex items-center gap-1.5">
-      <div className="flex items-center gap-0.5" aria-label={`Rated ${value.toFixed(1)} out of 5`}>
+      <div className="flex items-center gap-0.5" aria-label={`Rated ${value.toFixed(1)} out of `}>
         {[1, 2, 3, 4, 5].map((n) => (
-          <Star
+          <Heart
             key={n}
-            className={`${iconClass} ${
-              n <= Math.round(value)
-                ? 'fill-amber-500 text-amber-500'
-                : 'fill-stone-200 text-stone-200'
-            }`}
+            className={`${iconClass} ${n <= Math.round(value)
+              ? 'fill-red-500 text-red-500'
+              : 'fill-stone-200 text-stone-200'
+              }`}
           />
         ))}
       </div>

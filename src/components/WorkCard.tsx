@@ -8,7 +8,7 @@ import {
   labelFor,
 } from '@/lib/constants'
 import type { Composition, Genre, Language, Person } from '@/payload-types'
-import { RatingStars } from './RatingStars'
+import { RatingHearts } from './RatingHearts'
 
 export function WorkCard({ work }: { work: Composition }) {
   const composers = (work.credits ?? [])
@@ -58,7 +58,7 @@ export function WorkCard({ work }: { work: Composition }) {
           </div>
 
           <div className="shrink-0 text-right">
-            <RatingStars rating={work.ratingAverage} count={work.ratingCount} />
+            <RatingHearts rating={work.ratingAverage} count={work.ratingCount} />
           </div>
         </div>
 

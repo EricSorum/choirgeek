@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { MapPin } from 'lucide-react'
-import { RatingStars } from '@/components/RatingStars'
+import { RatingHearts } from '@/components/RatingHearts'
 import { getCurrentUser } from '@/lib/auth'
 import { PERSPECTIVE_OPTIONS, SHELF_OPTIONS, labelFor } from '@/lib/constants'
 import { getPayloadClient } from '@/lib/payload'
@@ -218,7 +218,7 @@ export default async function UserProfilePage({
                         </span>
                       </div>
                     </div>
-                    <RatingStars rating={rev.rating} />
+                    <RatingHearts rating={rev.rating} />
                   </div>
                   {rev.title && (
                     <h3 className="mt-3 text-sm font-semibold text-stone-900">{rev.title}</h3>
