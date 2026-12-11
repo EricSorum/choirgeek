@@ -48,13 +48,11 @@ export default async function HomePage() {
               Community Choral Repertoire Prototype
             </span>
             <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl">
-              The place to browse choral music, powered by choir geeks.
+              The definitive place to browse choral music.  Powered by choir geeks.
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
               Create the definitive collection of choral music alongside other singers, conductors, and composers.
-              Review and share your favorites, build  Read
-              perspectives from conductors, singers, and listeners, and track pieces for your next
-              program or personal playlist.
+              Review your favorites, build lists, and share experiences.
             </p>
 
             <form action="/catalog" method="get" className="mt-7 flex flex-col gap-2 sm:flex-row">
@@ -138,67 +136,69 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {recentReviewsRes.docs.length > 0 && (
-        <section className="mx-auto max-w-6xl px-4 pb-10 sm:px-6">
-          <h2 className="text-xl font-bold text-slate-900">Recent Community Notes</h2>
-          <p className="text-sm text-slate-600">
-            Perspectives from conductors, singers, and listeners across the catalog.
-          </p>
+      {
+        recentReviewsRes.docs.length > 0 && (
+          <section className="mx-auto max-w-6xl px-4 pb-10 sm:px-6">
+            <h2 className="text-xl font-bold text-slate-900">Recent Community Notes</h2>
+            <p className="text-sm text-slate-600">
+              Perspectives from conductors, singers, and listeners across the catalog.
+            </p>
 
-          <div className="mt-5 grid gap-4 md:grid-cols-2">
-            {recentReviewsRes.docs.map((rev) => {
-              const comp =
-                rev.composition && typeof rev.composition === 'object'
-                  ? (rev.composition as Composition)
-                  : null
-              const reviewer =
-                rev.user && typeof rev.user === 'object' ? (rev.user as User) : null
+            <div className="mt-5 grid gap-4 md:grid-cols-2">
+              {recentReviewsRes.docs.map((rev) => {
+                const comp =
+                  rev.composition && typeof rev.composition === 'object'
+                    ? (rev.composition as Composition)
+                    : null
+                const reviewer =
+                  rev.user && typeof rev.user === 'object' ? (rev.user as User) : null
 
-              return (
-                <article
-                  key={rev.id}
-                  className="rounded-xl border border-slate-200 bg-white p-5"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      {comp ? (
-                        <Link
-                          href={`/works/${comp.slug}`}
-                          className="font-semibold text-slate-900 hover:text-mist-900"
-                        >
-                          {comp.title}
-                        </Link>
-                      ) : null}
-                      <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-500">
-                        {reviewer && (
+                return (
+                  <article
+                    key={rev.id}
+                    className="rounded-xl border border-slate-200 bg-white p-5"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <div>
+                        {comp ? (
                           <Link
-                            href={`/u/${reviewer.username}`}
-                            className="font-medium text-slate-700 hover:underline"
+                            href={`/works/${comp.slug}`}
+                            className="font-semibold text-slate-900 hover:text-mist-900"
                           >
-                            {reviewer.displayName}
+                            {comp.title}
                           </Link>
-                        )}
-                        <span className="rounded bg-slate-100 px-2 py-0.5 font-medium text-slate-700">
-                          {labelFor(PERSPECTIVE_OPTIONS, rev.perspective)}
-                        </span>
+                        ) : null}
+                        <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+                          {reviewer && (
+                            <Link
+                              href={`/u/${reviewer.username}`}
+                              className="font-medium text-slate-700 hover:underline"
+                            >
+                              {reviewer.displayName}
+                            </Link>
+                          )}
+                          <span className="rounded bg-slate-100 px-2 py-0.5 font-medium text-slate-700">
+                            {labelFor(PERSPECTIVE_OPTIONS, rev.perspective)}
+                          </span>
+                        </div>
                       </div>
+                      <RatingHearts rating={rev.rating} />
                     </div>
-                    <RatingHearts rating={rev.rating} />
-                  </div>
-                  {rev.title && (
-                    <p className="mt-3 text-sm font-semibold text-slate-800">{rev.title}</p>
-                  )}
-                  {rev.body && (
-                    <p className="mt-1.5 line-clamp-3 text-sm leading-relaxed text-slate-600">
-                      {rev.body}
-                    </p>
-                  )}
-                </article>
-              )
-            })}
-          </div>
-        </section>
-      )}
-    </main>
+                    {rev.title && (
+                      <p className="mt-3 text-sm font-semibold text-slate-800">{rev.title}</p>
+                    )}
+                    {rev.body && (
+                      <p className="mt-1.5 line-clamp-3 text-sm leading-relaxed text-slate-600">
+                        {rev.body}
+                      </p>
+                    )}
+                  </article>
+                )
+              })}
+            </div>
+          </section>
+        )
+      }
+    </main >
   )
 }
