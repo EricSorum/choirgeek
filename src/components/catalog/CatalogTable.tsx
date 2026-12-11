@@ -174,7 +174,7 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
             return (
               <TableRow
                 key={work.id}
-                className="border-slate-200/80 odd:bg-white even:bg-slate-50/40 hover:bg-amber-50/40"
+                className="border-slate-200/80 odd:bg-white even:bg-slate-50/40 hover:bg-mist-50/40"
               >
                 <TableCell className="hidden px-2.5 py-2 text-right text-xs font-medium tabular-nums text-slate-400 sm:table-cell">
                   {rank}
@@ -184,7 +184,7 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                   <Link
                     href={`/works/${work.slug}`}
                     aria-label={work.title}
-                    className="flex h-10 w-9 items-center justify-center rounded-xs border border-slate-200 bg-slate-100/70 text-slate-400 transition hover:border-amber-800/40 hover:text-amber-900"
+                    className="flex h-10 w-9 items-center justify-center rounded-xs border border-slate-200 bg-slate-100/70 text-slate-400 transition hover:border-mist-800/40 hover:text-mist-900"
                   >
                     <Music className="size-4" />
                   </Link>
@@ -289,7 +289,7 @@ export function CatalogTable({ works, filters, startIndex }: Props) {
                         <Badge
                           key={v}
                           variant="secondary"
-                          className="rounded-xs bg-amber-900/10 px-1.5 py-0 text-[11px] font-medium text-amber-950"
+                          className="rounded-xs bg-mist-900/10 px-1.5 py-0 text-[11px] font-medium text-mist-950"
                         >
                           {v}
                         </Badge>

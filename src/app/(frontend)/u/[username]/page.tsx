@@ -98,7 +98,7 @@ export default async function UserProfilePage({
               {(profile.musicalPerspectives ?? []).map((p) => (
                 <span
                   key={p}
-                  className="rounded-full bg-amber-900/10 px-3 py-0.5 text-xs font-semibold text-amber-950"
+                  className="rounded-full bg-mist-900/10 px-3 py-0.5 text-xs font-semibold text-mist-950"
                 >
                   {labelFor(PERSPECTIVE_OPTIONS, p)}
                 </span>
@@ -162,7 +162,7 @@ export default async function UserProfilePage({
                       <li key={`${shelf.value}-${item.id}`} className="py-2.5">
                         <Link
                           href={`/works/${comp.slug}`}
-                          className="text-sm font-semibold text-slate-900 hover:text-amber-900"
+                          className="text-sm font-semibold text-slate-900 hover:text-mist-900"
                         >
                           {comp.title}
                         </Link>
@@ -207,13 +207,13 @@ export default async function UserProfilePage({
                       {comp && (
                         <Link
                           href={`/works/${comp.slug}`}
-                          className="text-base font-semibold text-slate-900 hover:text-amber-900"
+                          className="text-base font-semibold text-slate-900 hover:text-mist-900"
                         >
                           {comp.title}
                         </Link>
                       )}
                       <div className="mt-1 flex items-center gap-2">
-                        <span className="rounded-full bg-amber-900/10 px-2.5 py-0.5 text-xs font-semibold text-amber-950">
+                        <span className="rounded-full bg-mist-900/10 px-2.5 py-0.5 text-xs font-semibold text-mist-950">
                           {labelFor(PERSPECTIVE_OPTIONS, rev.perspective)}
                         </span>
                       </div>

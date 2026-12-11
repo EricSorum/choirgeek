@@ -30,13 +30,13 @@ export function WorkCard({ work }: { work: Composition }) {
       : null
 
   return (
-    <article className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 transition hover:border-amber-800/40 hover:shadow-sm">
+    <article className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 transition hover:border-mist-800/40 hover:shadow-sm">
       <div>
         <div className="flex items-start justify-between gap-3">
           <div>
             <Link
               href={`/works/${work.slug}`}
-              className="text-lg font-semibold leading-snug text-slate-900 hover:text-amber-900"
+              className="text-lg font-semibold leading-snug text-slate-900 hover:text-mist-900"
             >
               {work.title}
             </Link>
@@ -47,7 +47,7 @@ export function WorkCard({ work }: { work: Composition }) {
                     {idx > 0 && ', '}
                     <Link
                       href={`/people/${person.slug}`}
-                      className="font-medium text-slate-700 hover:text-amber-900 hover:underline"
+                      className="font-medium text-slate-700 hover:text-mist-900 hover:underline"
                     >
                       {person.name}
                     </Link>
@@ -73,7 +73,7 @@ export function WorkCard({ work }: { work: Composition }) {
         {(work.voicingSummary ?? []).map((v) => (
           <span
             key={v}
-            className="rounded-md bg-amber-900/10 px-2 py-0.5 text-xs font-semibold text-amber-950"
+            className="rounded-md bg-mist-900/10 px-2 py-0.5 text-xs font-semibold text-mist-950"
           >
             {labelFor(VOICING_OPTIONS, v)}
           </span>

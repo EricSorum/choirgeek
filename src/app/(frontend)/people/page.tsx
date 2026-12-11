@@ -45,7 +45,7 @@ export default async function PeopleDirectoryPage({
               name="q"
               defaultValue={q}
               placeholder="Filter by name…"
-              className="w-full rounded-lg border border-slate-200 bg-white py-1.5 pl-9 pr-3 text-sm focus:border-amber-800 focus:outline-none"
+              className="w-full rounded-lg border border-slate-200 bg-white py-1.5 pl-9 pr-3 text-sm focus:border-mist-800 focus:outline-none"
             />
           </div>
         </form>
@@ -61,7 +61,7 @@ export default async function PeopleDirectoryPage({
             <Link
               key={person.id}
               href={`/people/${person.slug}`}
-              className="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-amber-800/40 hover:shadow-xs"
+              className="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-mist-800/40 hover:shadow-xs"
             >
               <h2 className="font-semibold text-slate-900">{person.name}</h2>
               <p className="mt-1 text-xs text-slate-500">

@@ -27,7 +27,7 @@ export function LoginForm({ nextPath }: { nextPath: string }) {
           type="email"
           required
           autoComplete="email"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -41,7 +41,7 @@ export function LoginForm({ nextPath }: { nextPath: string }) {
           type="password"
           required
           autoComplete="current-password"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -54,14 +54,14 @@ export function LoginForm({ nextPath }: { nextPath: string }) {
       <button
         type="submit"
         disabled={isPending}
-        className="w-full rounded-lg bg-amber-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-800 disabled:opacity-60"
+        className="w-full rounded-lg bg-mist-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-mist-800 disabled:opacity-60"
       >
         {isPending ? 'Signing in…' : 'Sign in'}
       </button>
 
       <p className="text-center text-xs text-slate-600">
         New to ChoirGeek?{' '}
-        <Link href="/register" className="font-semibold text-amber-900 hover:underline">
+        <Link href="/register" className="font-semibold text-mist-900 hover:underline">
           Create an account
         </Link>
       </p>
@@ -84,7 +84,7 @@ export function RegisterForm() {
           type="text"
           required
           placeholder="e.g. Elena Rostova"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -98,7 +98,7 @@ export function RegisterForm() {
           type="text"
           required
           placeholder="e.g. elena_soprano"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -112,7 +112,7 @@ export function RegisterForm() {
           type="email"
           required
           autoComplete="email"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -127,7 +127,7 @@ export function RegisterForm() {
           required
           minLength={8}
           autoComplete="new-password"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -157,14 +157,14 @@ export function RegisterForm() {
       <button
         type="submit"
         disabled={isPending}
-        className="w-full rounded-lg bg-amber-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-800 disabled:opacity-60"
+        className="w-full rounded-lg bg-mist-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-mist-800 disabled:opacity-60"
       >
         {isPending ? 'Creating account…' : 'Create Account'}
       </button>
 
       <p className="text-center text-xs text-slate-600">
         Already have an account?{' '}
-        <Link href="/login" className="font-semibold text-amber-900 hover:underline">
+        <Link href="/login" className="font-semibold text-mist-900 hover:underline">
           Sign in
         </Link>
       </p>
@@ -191,7 +191,7 @@ export function AccountProfileForm({ user }: { user: User }) {
           type="text"
           required
           defaultValue={user.displayName}
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -205,7 +205,7 @@ export function AccountProfileForm({ user }: { user: User }) {
           type="text"
           defaultValue={user.location ?? ''}
           placeholder="e.g. Chicago, IL"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -239,7 +239,7 @@ export function AccountProfileForm({ user }: { user: User }) {
           rows={3}
           defaultValue={user.bio ?? ''}
           placeholder="Tell other musicians about your choir, voice part, or choral tastes…"
-          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+          className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
         />
       </div>
 
@@ -257,14 +257,14 @@ export function AccountProfileForm({ user }: { user: User }) {
       <div className="flex items-center justify-between gap-3">
         <Link
           href={`/u/${user.username}`}
-          className="text-xs font-semibold text-amber-900 hover:underline"
+          className="text-xs font-semibold text-mist-900 hover:underline"
         >
           View public profile →
         </Link>
         <button
           type="submit"
           disabled={isPending}
-          className="rounded-lg bg-amber-900 px-4 py-2 text-sm font-semibold text-white hover:bg-amber-800 disabled:opacity-60"
+          className="rounded-lg bg-mist-900 px-4 py-2 text-sm font-semibold text-white hover:bg-mist-800 disabled:opacity-60"
         >
           {isPending ? 'Saving…' : 'Save Changes'}
         </button>

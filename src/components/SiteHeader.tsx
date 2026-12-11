@@ -9,17 +9,17 @@ export function SiteHeader({ user }: { user: User | null }) {
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2 text-slate-900">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-amber-900 text-amber-50">
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-mist-900 text-mist-50">
               <Music2 className="h-4 w-4" />
             </span>
             <span className="text-lg font-bold tracking-tight">ChoirGeek</span>
           </Link>
 
           <nav className="hidden items-center gap-5 text-sm font-medium text-slate-600 sm:flex">
-            <Link href="/catalog" className="transition hover:text-amber-900">
+            <Link href="/catalog" className="transition hover:text-mist-900">
               Catalog
             </Link>
-            <Link href="/people" className="transition hover:text-amber-900">
+            <Link href="/people" className="transition hover:text-mist-900">
               Composers &amp; People
             </Link>
           </nav>
@@ -32,7 +32,7 @@ export function SiteHeader({ user }: { user: User | null }) {
               type="search"
               name="q"
               placeholder="Search titles, composers, texts…"
-              className="w-full rounded-lg border border-slate-200 bg-slate-50 py-1.5 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-amber-800 focus:bg-white focus:outline-none"
+              className="w-full rounded-lg border border-slate-200 bg-slate-50 py-1.5 pl-9 pr-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-mist-800 focus:bg-white focus:outline-none"
             />
           </div>
         </form>
@@ -44,12 +44,12 @@ export function SiteHeader({ user }: { user: User | null }) {
                 href={`/u/${user.username}`}
                 className="flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 font-medium text-slate-800 transition hover:bg-slate-50"
               >
-                <UserIcon className="h-3.5 w-3.5 text-amber-900" />
+                <UserIcon className="h-3.5 w-3.5 text-mist-900" />
                 <span>@{user.username}</span>
               </Link>
               <Link
                 href="/account"
-                className="hidden text-slate-600 transition hover:text-amber-900 md:inline"
+                className="hidden text-slate-600 transition hover:text-mist-900 md:inline"
               >
                 Account
               </Link>
@@ -66,13 +66,13 @@ export function SiteHeader({ user }: { user: User | null }) {
             <>
               <Link
                 href="/login"
-                className="font-medium text-slate-700 transition hover:text-amber-900"
+                className="font-medium text-slate-700 transition hover:text-mist-900"
               >
                 Sign in
               </Link>
               <Link
                 href="/register"
-                className="rounded-lg bg-amber-900 px-3.5 py-1.5 font-medium text-white transition hover:bg-amber-800"
+                className="rounded-lg bg-mist-900 px-3.5 py-1.5 font-medium text-white transition hover:bg-mist-800"
               >
                 Join
               </Link>

@@ -12,13 +12,13 @@ export function SiteFooter() {
           </p>
         </div>
         <div className="flex flex-wrap gap-5 text-xs font-medium text-slate-600">
-          <Link href="/catalog" className="hover:text-amber-900">
+          <Link href="/catalog" className="hover:text-mist-900">
             Browse Catalog
           </Link>
-          <Link href="/people" className="hover:text-amber-900">
+          <Link href="/people" className="hover:text-mist-900">
             Composers &amp; People
           </Link>
-          <Link href="/admin" className="hover:text-amber-900">
+          <Link href="/admin" className="hover:text-mist-900">
             Curator Admin
           </Link>
         </div>

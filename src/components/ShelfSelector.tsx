@@ -47,7 +47,7 @@ export function ShelfSelector({
           </p>
           <Link
             href={`/login?next=/works/${workSlug}`}
-            className="rounded-lg bg-amber-900 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-amber-800"
+            className="rounded-lg bg-mist-900 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-mist-800"
           >
             Sign in to save
           </Link>
@@ -86,7 +86,7 @@ export function ShelfSelector({
         <button
           type="button"
           onClick={() => setShowNotes((v) => !v)}
-          className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 hover:text-amber-900"
+          className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 hover:text-mist-900"
         >
           <NotebookPen className="h-3.5 w-3.5" />
           {showNotes ? 'Hide note' : 'Add personal note'}
@@ -104,8 +104,8 @@ export function ShelfSelector({
               disabled={isPending}
               onClick={() => handleToggle(option.value)}
               className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition ${active
-                  ? 'border-amber-900 bg-amber-900 text-white'
-                  : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-amber-800/50 hover:bg-white'
+                ? 'border-mist-900 bg-mist-900 text-white'
+                : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-mist-800/50 hover:bg-white'
                 }`}
             >
               <Icon className="h-3.5 w-3.5" />
@@ -124,7 +124,7 @@ export function ShelfSelector({
             rows={2}
             defaultValue={initialNotes}
             placeholder="Rehearsal ideas, concert season, vocal range notes…"
-            className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+            className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
           />
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs text-slate-500">

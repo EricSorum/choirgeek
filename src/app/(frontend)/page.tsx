@@ -44,7 +44,7 @@ export default async function HomePage() {
       <section className="border-b border-slate-200">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-18">
           <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-900/20 bg-amber-900/10 px-3 py-1 text-xs font-semibold text-amber-950">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-mist-900/20 bg-mist-900/10 px-3 py-1 text-xs font-semibold text-mist-950">
               Community Choral Repertoire Prototype
             </span>
             <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl">
@@ -64,12 +64,12 @@ export default async function HomePage() {
                   type="search"
                   name="q"
                   placeholder="Search by title, composer, lyricist, or incipit…"
-                  className="w-full rounded-xl border border-slate-300 bg-white py-3 pl-10 pr-4 text-sm text-slate-900 shadow-xs placeholder:text-slate-400 focus:border-amber-800 focus:outline-none"
+                  className="w-full rounded-xl border border-slate-300 bg-white py-3 pl-10 pr-4 text-sm text-slate-900 shadow-xs placeholder:text-slate-400 focus:border-mist-800 focus:outline-none"
                 />
               </div>
               <button
                 type="submit"
-                className="rounded-xl bg-amber-900 px-6 py-3 text-sm font-semibold text-white shadow-xs transition hover:bg-amber-800"
+                className="rounded-xl bg-mist-900 px-6 py-3 text-sm font-semibold text-white shadow-xs transition hover:bg-mist-800"
               >
                 Search Catalog
               </button>
@@ -80,7 +80,7 @@ export default async function HomePage() {
                 <Link
                   key={chip.href}
                   href={chip.href}
-                  className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 transition hover:border-amber-800 hover:text-amber-900"
+                  className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 transition hover:border-mist-800 hover:text-mist-900"
                 >
                   {chip.label}
                 </Link>
@@ -91,21 +91,21 @@ export default async function HomePage() {
           <div className="mt-10 grid grid-cols-3 gap-4 border-t border-slate-200/80 pt-6 sm:max-w-xl">
             <div>
               <div className="flex items-center gap-1.5 text-xs font-medium text-slate-500">
-                <BookOpen className="h-3.5 w-3.5 text-amber-900" />
+                <BookOpen className="h-3.5 w-3.5 text-mist-900" />
                 Compositions
               </div>
               <p className="mt-1 text-2xl font-bold text-slate-900">{worksCount.totalDocs}</p>
             </div>
             <div>
               <div className="flex items-center gap-1.5 text-xs font-medium text-slate-500">
-                <Star className="h-3.5 w-3.5 text-amber-900" />
+                <Star className="h-3.5 w-3.5 text-mist-900" />
                 Voicings &amp; Editions
               </div>
               <p className="mt-1 text-2xl font-bold text-slate-900">{arrCount.totalDocs}</p>
             </div>
             <div>
               <div className="flex items-center gap-1.5 text-xs font-medium text-slate-500">
-                <Users className="h-3.5 w-3.5 text-amber-900" />
+                <Users className="h-3.5 w-3.5 text-mist-900" />
                 People
               </div>
               <p className="mt-1 text-2xl font-bold text-slate-900">{peopleCount.totalDocs}</p>
@@ -124,7 +124,7 @@ export default async function HomePage() {
           </div>
           <Link
             href="/catalog"
-            className="inline-flex items-center gap-1 text-sm font-semibold text-amber-900 hover:underline"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-mist-900 hover:underline"
           >
             View full catalog
             <ArrowRight className="h-4 w-4" />
@@ -164,7 +164,7 @@ export default async function HomePage() {
                       {comp ? (
                         <Link
                           href={`/works/${comp.slug}`}
-                          className="font-semibold text-slate-900 hover:text-amber-900"
+                          className="font-semibold text-slate-900 hover:text-mist-900"
                         >
                           {comp.title}
                         </Link>

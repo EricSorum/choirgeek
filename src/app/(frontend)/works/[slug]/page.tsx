@@ -132,7 +132,7 @@ export default async function WorkDetailPage({
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
       <nav className="mb-4 text-xs text-slate-500">
-        <Link href="/catalog" className="hover:text-amber-900 hover:underline">
+        <Link href="/catalog" className="hover:text-mist-900 hover:underline">
           Catalog
         </Link>
         <span className="mx-2">/</span>
@@ -167,7 +167,7 @@ export default async function WorkDetailPage({
                       <dd>
                         <Link
                           href={`/people/${person.slug}`}
-                          className="font-semibold text-amber-950 hover:text-amber-800 hover:underline"
+                          className="font-semibold text-mist-950 hover:text-mist-800 hover:underline"
                         >
                           {person.name}
                         </Link>
@@ -250,7 +250,7 @@ export default async function WorkDetailPage({
                   href={work.provenance.sourceUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1 font-medium text-amber-900 hover:underline"
+                  className="inline-flex items-center gap-1 font-medium text-mist-900 hover:underline"
                 >
                   Source record
                   <ExternalLink className="h-3 w-3" />
@@ -301,7 +301,7 @@ export default async function WorkDetailPage({
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="rounded-md bg-amber-900 px-2 py-0.5 text-xs font-bold text-white">
+                        <span className="rounded-md bg-mist-900 px-2 py-0.5 text-xs font-bold text-white">
                           {labelFor(VOICING_OPTIONS, arr.voicingCategory)}
                         </span>
                         <h3 className="text-base font-semibold text-slate-900">
@@ -332,7 +332,7 @@ export default async function WorkDetailPage({
                                 {labelFor(ARRANGEMENT_CREDIT_ROLES, c.role)}:{' '}
                                 <Link
                                   href={`/people/${person.slug}`}
-                                  className="font-medium text-amber-950 hover:underline"
+                                  className="font-medium text-mist-950 hover:underline"
                                 >
                                   {person.name}
                                 </Link>
@@ -360,7 +360,7 @@ export default async function WorkDetailPage({
                           href={link.url}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-800 transition hover:border-amber-800 hover:bg-white hover:text-amber-900"
+                          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-800 transition hover:border-mist-800 hover:bg-white hover:text-mist-900"
                         >
                           <ExternalLink className="h-3.5 w-3.5" />
                           <span>{link.label}</span>
@@ -450,14 +450,14 @@ export default async function WorkDetailPage({
                         {reviewer ? (
                           <Link
                             href={`/u/${reviewer.username}`}
-                            className="font-semibold text-slate-900 hover:text-amber-900 hover:underline"
+                            className="font-semibold text-slate-900 hover:text-mist-900 hover:underline"
                           >
                             {reviewer.displayName}
                           </Link>
                         ) : (
                           <span className="font-semibold text-slate-900">Member</span>
                         )}
-                        <span className="rounded-full bg-amber-900/10 px-2.5 py-0.5 text-xs font-semibold text-amber-950">
+                        <span className="rounded-full bg-mist-900/10 px-2.5 py-0.5 text-xs font-semibold text-mist-950">
                           {labelFor(PERSPECTIVE_OPTIONS, rev.perspective)}
                         </span>
                         {typeof rev.perceivedDifficulty === 'number' && (

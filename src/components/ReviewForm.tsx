@@ -43,7 +43,7 @@ export function ReviewForm({
         <div className="mt-4 flex gap-3">
           <Link
             href={`/login?next=/works/${workSlug}`}
-            className="rounded-lg bg-amber-900 px-4 py-2 text-sm font-semibold text-white hover:bg-amber-800"
+            className="rounded-lg bg-mist-900 px-4 py-2 text-sm font-semibold text-white hover:bg-mist-800"
           >
             Sign in to Review
           </Link>
@@ -107,7 +107,7 @@ export function ReviewForm({
                   className="p-0.5 transition hover:scale-110"
                 >
                   <Star
-                    className={`h-6 w-6 ${filled ? 'fill-amber-500 text-amber-500' : 'fill-slate-200 text-slate-200'
+                    className={`h-6 w-6 ${filled ? 'fill-mist-500 text-mist-500' : 'fill-slate-200 text-slate-200'
                       }`}
                   />
                 </button>
@@ -128,7 +128,7 @@ export function ReviewForm({
               id="rev-perspective"
               name="perspective"
               defaultValue={existingReview?.perspective ?? defaultPerspective}
-              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-mist-800 focus:outline-none"
             >
               {PERSPECTIVE_OPTIONS.map((o) => (
                 <option key={o.value} value={o.value}>
@@ -146,7 +146,7 @@ export function ReviewForm({
               id="rev-arrangement"
               name="arrangementId"
               defaultValue={existingArrId ? String(existingArrId) : ''}
-              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-mist-800 focus:outline-none"
             >
               <option value="">Composition in general</option>
               {arrangements.map((arr) => (
@@ -169,7 +169,7 @@ export function ReviewForm({
                   ? String(existingReview.perceivedDifficulty)
                   : ''
               }
-              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm focus:border-mist-800 focus:outline-none"
             >
               <option value="">Not specified</option>
               {DIFFICULTY_OPTIONS.map((o) => (
@@ -191,7 +191,7 @@ export function ReviewForm({
             type="text"
             defaultValue={existingReview?.title ?? ''}
             placeholder="e.g., Rewarding blend work for an intermediate SATB choir"
-            className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-1.5 text-sm focus:border-amber-800 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-1.5 text-sm focus:border-mist-800 focus:outline-none"
           />
         </div>
 
@@ -205,7 +205,7 @@ export function ReviewForm({
             rows={3}
             defaultValue={existingReview?.body ?? ''}
             placeholder="Share vocal range demands, tuning challenges, programming fit, or what stood out to you…"
-            className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-amber-800 focus:outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-mist-800 focus:outline-none"
           />
         </div>
 
@@ -217,7 +217,7 @@ export function ReviewForm({
           <button
             type="submit"
             disabled={isPending || rating === 0}
-            className="rounded-lg bg-amber-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-amber-800 disabled:opacity-50"
+            className="rounded-lg bg-mist-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-mist-800 disabled:opacity-50"
           >
             {isPending ? 'Saving…' : existingReview ? 'Update Review' : 'Publish Review'}
           </button>
